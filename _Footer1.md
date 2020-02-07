@@ -12,116 +12,24 @@ Moreover, MathMod can also be used to generate animations that showcase how the 
 <body>
 <center>
 <table>
-<tr>
 <td width="690">
-<center>
-<center><img border="0" src="images/spiralemini.png"></center>
 
-<p class="noindent">
-<center><h3> <i><span lang="en-ca"><font face="Georgia">
- Screenshots
-</font> </span></i>  </h3>
-
-<a target="_blank" href="images/MathMod_062/062a.png">
-<img border="0" src="images/MathMod_062/062am.png" width="225" height="150"></a>
-<a target="_blank" href="images/MathMod_062/062b.png">
-<img border="0" src="images/MathMod_062/062bm.png" width="225" height="150"></a>
-<a target="_blank" href="images/MathMod_062/062c.png">
-<img border="0" src="images/MathMod_062/062cm.png" width="225" height="150"></a>
-
-<a target="_blank" href="images/MathMod_060/25049-1.png">
-<img border="0" src="images/MathMod_060/25049-1mini.png" width="225" height="150"></a>
-<a target="_blank" href="images/MathMod_060/25049-2.png">
-<img border="0" src="images/MathMod_060/25049-2mini.png" width="225" height="150"></a>
-<a target="_blank" href="images/MathMod_060/25049-3.png">
-<img border="0" src="images/MathMod_060/25049-3mini.png" width="225" height="150"></a>
-
-<a target="_blank" href="images/k3d115.png">
-<img border="0" src="images/k3d115mini.png" width="225" height="150"></a>
-<a target="_blank" href="images/k3d119.png">
-<img border="0" src="images/k3d119mini.png" width="225" height="150"></a>
-<a target="_blank" href="images/k3d1110.png">
-<img border="0" src="images/k3d1110mini.png" width="225" height="150"></a>
-<a target="_blank" href="images/k3d1111.png"><br>
-<img border="0" src="images/k3d1111mini.png" width="225" height="150"></a>
-<a target="_blank" href="images/k3d1113.png">
-<img border="0" src="images/k3d1113mini.png" width="225" height="150"></a>
-<a target="_blank" href="images/k3d1114.png">
-<img border="0" src="images/k3d1114mini.png" width="225" height="150"></a>
-
-<a target="_blank" href="images/k3d1161.png">
-<img border="0" src="images/k3d1161mini.png" width="225" height="150"></a>
-<a target="_blank" href="images/k3d1171.png">
-<img border="0" src="images/k3d1171mini.png" width="225" height="150"></a>
-<a target="_blank" href="images/k3d1181.png">
-<img border="0" src="images/k3d1181mini.png" width="225" height="150"></a>
-
-
-</center>
-
-<center><img border="0" src="images/kuenmini.png"></center>
-
-
-
-<p class="noindent">
-<center>
-<h3><i><span lang="en-ca"><font face="Georgia">
-And because (*) isn't totally true...
-</font></span></i></h3>
-
-<h1>MathMod Features</h1>
-</center>
+<center><h1>MathMod Features</h1></center>
 <ol>
   <li>
-Interactive visualization with mouse events (Right: Rotate, Middle: translate 
-and left: Scale).
+.
   </li>
   <li>
-
-Real time animation (rotation) and morph (by the introduction of t_time variable). Animation and morph 
-can also be monitored by controls that affect the CPU usage and t_time step.
-</li>
-</ol>
-Supported formats are:<br>
-<ol>
-<li>
-OBJ: a well-known file format supported by the majority of 3D applications (Blender, MAYA and Moray...).
-</li>
-</ol>  
-</li>
-</ol>
-
-<center><img border="0" src="images/limpmini.png"></center>
-
-
-<center>
-<h1>MathMod Usage </h1>
-</center>
-
-<ol>
-<li>
-Export to OBJ file format.<br>
+.
 </li>
 </ol>
 
 
-<center><img border="0" src="images/kidneymini.png"></center>
+<center><h1>MathMod Usage </h1></center>
  
 <center><h1>MathMod Overview </h1></center>
 
-
-<h2> Parametric Surface:</h2>
-
-<center><img border="0" src="images/torusmini.png"></center>
-
-<h2> MathMod defined functions:</h2>
-
-
-
-
-
-
-<center>Supported functions: </center>
+<center><h1>Supported mathematical functions: </h1></center>
 <br>
 <b>
 <center>
@@ -240,30 +148,16 @@ Export to OBJ file format.<br>
 </b>
 <br>
 
-<center><img border="0" src="images/fresnelmini.png"></center>
+<center><h1>User defined functions :</h1></center>
 
-<h2> User defined functions :</h2>
-<p class="noindent">
+<center><h1>Animation and Morph : </h1></center>
 
-<center><img border="0" src="images/shellmini.png"></center> 
+<center><h1>Forum : </h1></center>
 
-<h2> Animation and Morph : </h2>
-
-<center><img border="0" src="images/boymini.png"></center>
-
-<h2> Forum : </h2>
-
-<h2> Download : </h2>
+<center><h1>Download : </h1></center>
 
 
-
-<center><h3> 
-<span style="background-color: #FF0000">For More Download :
-</span></h3>
-</center>
 </td>
-</tr>
 </table>
 </center>
 </body>
-</html>
