@@ -1,18 +1,16 @@
-### MathMod is a powerful yet easy to use mathematical software that allows you to perform complex 3D and 4D surface modeling and rendering. 
+# MathMod Overview 
+
+MathMod is a powerful yet easy to use mathematical software that allows you to perform complex 3D and 4D surface modeling and rendering. 
 MathMod support implicit and parametric surfaces and offers a very large database of model samples that can be generated with it. Apart from visualizing the actual shape, you are also free to edit the scripts and equations in order to understand how each parameter influences and reshapes the model.
 
-### Export hypersurfaces to OBJ format in a simple manner
-
-MathMod allows you to play and learn, as well as generate objects which you can then export to OBJ format and use with a multitude of advanced animation and modelling software solutions.
-
-It comes with a more than generous collection of mathematical models on top of which you can work. You can study a model in detail by rotating it to any angle and zooming in. MathMod enables you to switch the mesh and fill on or off, smooth surfaces and display normales.
+MathMod allows you to play and learn, as well as generate objects which you can then export to OBJ format and use with a multitude of 3D mesh modeling program such as Blender, Meshlab...
 
 Moreover, MathMod can also be used to generate animations that showcase how the model morphs as it is given new parameters to work with.
 
 
 # Parametric equation
 
-## Introduction
+### Introduction
 
 In mathematics, a parametric equation defines a group of quantities as functions of one or more independent variables called parameters. Parametric equations are commonly used to express the coordinates of the points that make up a geometric object such as a curve or surface, in which case the equations are collectively called a parametric representation or parameterization (alternatively spelled as parametrisation) of the object.
 
@@ -22,15 +20,61 @@ form a parametric representation of the unit circle, where t is the parameter: A
 
 In addition to curves and surfaces, parametric equations can describe manifolds and algebraic varieties of higher dimension, with the number of parameters being equal to the dimension of the manifold or variety, and the number of equations being equal to the dimension of the space in which the manifold or variety is considered. 
 
-## Parametric surface
+### Parametric surface
 
 A parametric surface is the image of an open subset of the Euclidean plane (typically R^2) by a continuous function, in a topological space, generally a Euclidean space of dimension at least three. Usually the function is supposed to be continuously differentiable.
 
 Specifically, a parametric surface in R^3 is given by three functions of two variables u and v, called parameters
 
-    x = f1 ( u , v ) y = f2 ( u , v ) z = f3 ( u , v )
+### Script for a Parametric surface
 
+Parametric Equations for a surface with a sinusoidal curvature:
 
+> {
+>       "Param3D": {
+>         "Name": ["Sinus"],
+>         "Component": ["Sinus"],
+>         "Fx": ["u"],
+>         "Fy": ["v"],
+>         "Fz": ["-sin(pi*((u)^2+(v)^2))/3"],
+>         "Umin": ["-1"],
+>         "Umax": ["1"],
+>         "Vmin": ["-1"],
+>         "Vmax": ["1"]
+>       }
+>     }
+
+# Implicit function
+
+### Introduction
+
+In mathematics, an implicit equation is a relation of the form R ( x 1 , … , x n ) = 0 , where R is a function of several variables (often a polynomial). 
+
+For example, the implicit equation of the unit circle is x 2 + y 2 − 1 = 0 . 
+
+### Implicit surface
+
+An implicit surface in a Euclidean space (or, more generally, in an affine space) of dimension 3 is the set of the common zeros of a differentiable function of three variables
+
+    f ( x , y , z ) = 0. 
+
+### Script for a Parametric surface
+
+Implicit Equations for a surface with a sinusoidal curvature:
+
+> {
+>     "Iso3D": {
+>         "Name": ["Sinus"],
+>         "Component": ["Sinus"],
+>         "Fxyz": ["sin(pi*((x)^2+(y)^2))/4+z"],
+>         "Xmax": ["1"],
+>         "Xmin": ["-1"],
+>         "Ymax": ["1"],
+>         "Ymin": ["-1"],
+>         "Zmax": ["1"],
+>         "Zmin": ["-1"]
+>     }
+> }
 
 <body>
 <center>
