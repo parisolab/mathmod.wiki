@@ -26,7 +26,7 @@ A parametric surface is the image of an open subset of the Euclidean plane (typi
 
 Specifically, a parametric surface in R^3 is given by three functions of two variables u and v, called parameters
 
-### Script for a Parametric surface
+### Script example for a Parametric surface
 
 Parametric Equations for a surface with a sinusoidal curvature:
 
@@ -58,7 +58,7 @@ An implicit surface in a Euclidean space (or, more generally, in an affine space
 
     f ( x , y , z ) = 0. 
 
-### Script for a Parametric surface
+### Script example for an implicit surface
 
 Implicit Equations for a surface with a sinusoidal curvature:
 
