@@ -1,5 +1,5 @@
-### MathMod is a powerful yet easy to use software solution that allows you to perform complex 3D and 4D surface modelling. With it you are able to generate models and visualize them in implicit or parametric form.
-To make things a bit more comprehensive, MathMod offers you a very large database of model samples that can be generated with it. Apart from visualizing the actual shape, you are also free to edit the scripts and equations in order to understand how each parameter influences and reshapes the model.
+### MathMod is a powerful yet easy to use mathematical software that allows you to perform complex 3D and 4D surface modeling and rendering. MathMod support implicit and parametric surfaces.
+Also, MathMod offers you a very large database of model samples that can be generated with it. Apart from visualizing the actual shape, you are also free to edit the scripts and equations in order to understand how each parameter influences and reshapes the model.
 
 ### Export hypersurfaces to OBJ format in a simple manner
 
