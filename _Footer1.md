@@ -9,6 +9,21 @@ It comes with a more than generous collection of mathematical models on top of w
 
 Moreover, MathMod can also be used to generate animations that showcase how the model morphs as it is given new parameters to work with.
 
+
+### Parametric equation
+
+## Introduction
+
+In mathematics, a parametric equation defines a group of quantities as functions of one or more independent variables called parameters. Parametric equations are commonly used to express the coordinates of the points that make up a geometric object such as a curve or surface, in which case the equations are collectively called a parametric representation or parameterization (alternatively spelled as parametrisation) of the object.
+
+For example, the equations : x = cos(t) y = sin(t) 
+
+form a parametric representation of the unit circle, where t is the parameter: A point (x, y) is on the unit circle if and only if there is a value of t such that these two equations generate that point.
+
+In addition to curves and surfaces, parametric equations can describe manifolds and algebraic varieties of higher dimension, with the number of parameters being equal to the dimension of the manifold or variety, and the number of equations being equal to the dimension of the space in which the manifold or variety is considered. 
+
+
+
 <body>
 <center>
 <table>
