@@ -10,7 +10,7 @@ It comes with a more than generous collection of mathematical models on top of w
 Moreover, MathMod can also be used to generate animations that showcase how the model morphs as it is given new parameters to work with.
 
 
-### Parametric equation
+# Parametric equation
 
 ## Introduction
 
@@ -21,6 +21,14 @@ For example, the equations : x = cos(t) y = sin(t)
 form a parametric representation of the unit circle, where t is the parameter: A point (x, y) is on the unit circle if and only if there is a value of t such that these two equations generate that point.
 
 In addition to curves and surfaces, parametric equations can describe manifolds and algebraic varieties of higher dimension, with the number of parameters being equal to the dimension of the manifold or variety, and the number of equations being equal to the dimension of the space in which the manifold or variety is considered. 
+
+## Parametric surface
+
+A parametric surface is the image of an open subset of the Euclidean plane (typically R^2) by a continuous function, in a topological space, generally a Euclidean space of dimension at least three. Usually the function is supposed to be continuously differentiable.
+
+Specifically, a parametric surface in R^3 is given by three functions of two variables u and v, called parameters
+
+    x = f1 ( u , v ) y = f2 ( u , v ) z = f3 ( u , v )
 
 
 
