@@ -7,11 +7,9 @@ MathMod allows you to play and learn, as well as generate objects which you can 
 
 Moreover, MathMod can also be used to generate animations that showcase how the model morphs as it is given new parameters to work with.
 
-
-# Parametric equation
-
+# Supported types of mathematical equations
+## 1. Parametric equation
 ### Introduction
-
 In mathematics, a parametric equation defines a group of quantities as functions of one or more independent variables called parameters. Parametric equations are commonly used to express the coordinates of the points that make up a geometric object such as a curve or surface, in which case the equations are collectively called a parametric representation or parameterization (alternatively spelled as parametrisation) of the object.
 
 For example, the equations : x = cos(t) y = sin(t) 
@@ -24,51 +22,44 @@ In addition to curves and surfaces, parametric equations can describe manifolds 
 
 A parametric surface is the image of an open subset of the Euclidean plane (typically R^2) by a continuous function, in a topological space, generally a Euclidean space of dimension at least three. Usually the function is supposed to be continuously differentiable.
 
-Specifically, a parametric surface in R^3 is given by three functions of two variables u and v, called parameters
-
-# Implicit function
-
-### Introduction
-
+## 2. Implicit function
+### introduction
 In mathematics, an implicit equation is a relation of the form R ( x 1 , … , x n ) = 0 , where R is a function of several variables (often a polynomial). 
 
 For example, the implicit equation of the unit circle is x 2 + y 2 − 1 = 0 . 
-
 ### Implicit surface
-
 An implicit surface in a Euclidean space (or, more generally, in an affine space) of dimension 3 is the set of the common zeros of a differentiable function of three variables
 
     f ( x , y , z ) = 0. 
 
 # MathMod scripts overview
 
-## Scripts file format
+## 1. Scripts file format
 MathMod scripts are in JSON file format.
 A JSON file is a file that stores simple data structures and objects in JavaScript Object Notation (JSON) format, which is a standard data interchange format. It is primarily used for transmitting data between a web application and a server.
-## Supported types of mathematical equations
+## 2. Supported types of mathematical equations
 There are four major type of mathematical objects supported by MathMod:
-1.  "Iso3D"    : Isosurfaces
-2.  "Param3D"  : 3D parametric surfaces
-3.  "Param4D"  : 3D parametric surface
-4.  "ParIso"   : Isosurfaces + 3D parametric surfaces ("Iso3D" + "Param3D")
+1.  **"Iso3D"**    : Isosurfaces
+2.  **"Param3D"**  : 3D parametric surfaces
+3.  **"Param4D"**  : 3D parametric surface
+4.  **"ParIso"**   : Isosurfaces + 3D parametric surfaces ("Iso3D" + "Param3D")
 
-## Mandatory parameters according to the mathematical object type:
+## 3. Mandatory parameters according to the mathematical object type:
 1. ### Mandatory parameters for "Iso3D", "Param3D" and "Param4D":
 
- * "Name" : The script name is required and must be unique to each script. It's used to identify a script when stored in a collection file.
- * "Component": A mathematical object can a composition of more than one mathematical definitions. To help identify each component in a set of mathematically defined surfaces,  you must give each component a name (not necessarily unique though).
+ * **"Name"** : The script name is required and must be unique to each script. It's used to identify a script when stored in a collection file.
+ * **"Component"**: A mathematical object can a composition of more than one mathematical definitions. To help identify each component in a set of mathematically defined surfaces,  you must give each component a name (not necessarily unique though).
 
 2. ### Mandatory parameters for "Iso3D":
- * "Fxyz" to stode the mathematical implicit equations
- * "Xmax", "Xmin", "Ymax", "Ymin", "Zmax", "Zmin": The isosurfaces's definition domains.
+ * **"Fxyz"**: The actual implicit equations
+ * **"Xmax", "Xmin", "Ymax", "Ymin", "Zmax", "Zmin"** : The isosurfaces's definition domains.
 
 3. ### Mandatory parameters for "Param3D" and "Param4D":
- * "Fx", "Fy" and "Fz": parametric equations in the 3D space. "Fw" is required as the fourth dimension ("Param4D")
- * "Umax", "Umin", "Vmax", "Vmin": The definition domains for the parameters u and v.
+ * **"Fx", "Fy" , "Fz"**: parametric equations in the 3D space. **"Fw"** is required as the fourth dimension ("Param4D")
+ * **"Umax", "Umin", "Vmax", "Vmin"**: The definition domains for the parameters u and v.
 
-### Minimal Script example for isosurfaces:
+4. ### Minimal Script examples for iso/parametric surfaces:
 
-Implicit Equations for a surface with a sinusoidal curvature:
 >     {
 >       "Iso3D": {
 >         "Name": ["Sinus"],
@@ -82,7 +73,7 @@ Implicit Equations for a surface with a sinusoidal curvature:
 >         "Zmin": ["-1"],
 >       }
 >     }
-### Minimal Script example for Parametric surfaces:
+
 >     {
 >       "Param3D": {
 >         "Name": ["Sinus"],
@@ -96,6 +87,15 @@ Implicit Equations for a surface with a sinusoidal curvature:
 >         "Vmax": ["1"]
 >       }
 >     }
+
+5. ### Optional parameters:
+* **"Cnd"**: An implicit equation (according to x,y and z) to characterize a region in 3D space. The number of equations must be the same as the number of components.
+Example for an object including three components: "Cnd":["x>0", "", "y<0"]
+* **"Funct"**: User defined functions.
+example: "Funct": ["Si=sinx", "Co=cos(y), "SC=Si(x,y,z,t)*Co(x,y,z,t)"]
+* **"Const"**: User defined Constantes.
+Example: "Const": ["N=5", "P=pi/2", "E=N*P"]
+
 
 
 <body>
