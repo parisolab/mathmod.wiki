@@ -37,6 +37,9 @@ An implicit surface in a Euclidean space (or, more generally, in an affine space
 ## 1. Scripts file format
 MathMod scripts are in JSON file format.
 A JSON file is a file that stores simple data structures and objects in JavaScript Object Notation (JSON) format, which is a standard data interchange format. It is primarily used for transmitting data between a web application and a server.
+
+JSON objects are written in key/value pairs. Keys must be strings, and values must be a valid JSON data type (string, number, object, array, boolean or null). Keys and values are separated by a colon. Each key/value pair is separated by a comma.
+
 ## 2. Supported types of mathematical equations
 There are four major type of mathematical objects supported by MathMod:
 1.  **"Iso3D"**    : Isosurfaces
@@ -44,17 +47,17 @@ There are four major type of mathematical objects supported by MathMod:
 3.  **"Param4D"**  : 3D parametric surface
 4.  **"ParIso"**   : Isosurfaces + 3D parametric surfaces ("Iso3D" + "Param3D")
 
-## 3. Mandatory parameters according to the mathematical object type:
-1. ### Mandatory parameters for "Iso3D", "Param3D" and "Param4D":
+## 3. Mandatory Keys according to the mathematical object type:
+1. ### Mandatory Keys for "Iso3D", "Param3D" and "Param4D":
 
  * **"Name"** : The script name is required and must be unique to each script. It's used to identify a script when stored in a collection file.
  * **"Component"**: A mathematical object can a composition of more than one mathematical definitions. To help identify each component in a set of mathematically defined surfaces,  you must give each component a name (not necessarily unique though).
 
-2. ### Mandatory parameters for "Iso3D":
+2. ### Mandatory Keys for "Iso3D":
  * **"Fxyz"**: The actual implicit equations
  * **"Xmax", "Xmin", "Ymax", "Ymin", "Zmax", "Zmin"** : The isosurfaces's definition domains.
 
-3. ### Mandatory parameters for "Param3D" and "Param4D":
+3. ### Mandatory Keys for "Param3D" and "Param4D":
  * **"Fx", "Fy" , "Fz"**: parametric equations in the 3D space. **"Fw"** is required as the fourth dimension ("Param4D")
  * **"Umax", "Umin", "Vmax", "Vmin"**: The definition domains for the parameters u and v.
 
@@ -88,7 +91,7 @@ There are four major type of mathematical objects supported by MathMod:
 >       }
 >     }
 
-5. ### Optional parameters:
+5. ### Optional Keys:
 * **"Cnd"**: An implicit equation (according to x,y and z) to characterize a region in 3D space. The number of equations must be the same as the number of components.
 Example for an object including three components: "Cnd":["x>0", "", "y<0"]
 * **"Funct"**: User defined functions.
@@ -96,6 +99,9 @@ example: "Funct": ["Si=sinx", "Co=cos(y), "SC=Si(x,y,z,t)*Co(x,y,z,t)"]
 * **"Const"**: User defined Constantes.
 Example: "Const": ["N=5", "P=pi/2", "E=N*P"]
 
+* **"Description"**: Gives some information about the script author, date of release... 
+Example: "Description": ["Blobby Torus by Abderrahman Taha 07/10/2019"]
+* **_Any added new key will be simply ignored by MathMod unless it violates some syntax format rules for Objects in JSON_**
 
 
 <body>
