@@ -30,7 +30,8 @@ Specifically, a parametric surface in R^3 is given by three functions of two var
 
 Parametric Equations for a surface with a sinusoidal curvature:
 
-> {
+
+>     {
 >       "Param3D": {
 >         "Name": ["Sinus"],
 >         "Component": ["Sinus"],
@@ -61,8 +62,8 @@ An implicit surface in a Euclidean space (or, more generally, in an affine space
 ### Script example for an implicit surface
 
 Implicit Equations for a surface with a sinusoidal curvature:
-
-> {
+>
+>   {
 >     "Iso3D": {
 >         "Name": ["Sinus"],
 >         "Component": ["Sinus"],
@@ -74,7 +75,7 @@ Implicit Equations for a surface with a sinusoidal curvature:
 >         "Zmax": ["1"],
 >         "Zmin": ["-1"]
 >     }
-> }
+>   }
 
 <body>
 <center>
