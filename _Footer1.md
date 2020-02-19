@@ -92,12 +92,18 @@ There are four major type of mathematical objects supported by MathMod:
 >     }
 
 5. ### Optional Keys:
-* **"Cnd"**: An implicit equation (according to x,y and z) to characterize a region in 3D space. The number of equations must be the same as the number of components.
-Example for an object including three components: "Cnd":["x>0", "", "y<0"]
 * **"Funct"**: User defined functions.
-example: "Funct": ["Si=sinx", "Co=cos(y), "SC=Si(x,y,z,t)*Co(x,y,z,t)"]
+Example: "Funct": ["Si=sinx", "Co=cos(y), "SC=Si(x,y,z,t)*Co(x,y,z,t)"]
+
 * **"Const"**: User defined Constantes.
 Example: "Const": ["N=5", "P=pi/2", "E=N*P"]
+
+* **"Cnd"**: An implicit equation (according to x,y and z) to characterize a region in 3D space. The number of equations must be the same as the number of components.
+Example for an object including three components: "Cnd":["x>0", "", "y<0"]
+
+* **"Grid"**: User defined grid values. The number of grid values is related to the number of components:
+Isosurfaces require one grid value for each component (ie: the same grid value for parameters "x", "y" and "z") but parametric surfaces require two (ie one for "u" and one for "v")
+Example for a parametric surface with one component: "Grid":["100", "150"]
 
 * **"Description"**: Gives some information about the script author, date of release... 
 Example: "Description": ["Blobby Torus by Abderrahman Taha 07/10/2019"]
