@@ -85,9 +85,15 @@ There are four major type of mathematical objects supported by MathMod:
 1.  "Iso3D"    : Isosurfaces
 2.  "Param3D"  : 3D parametric surfaces
 3.  "Param4D"  : 3D parametric surface
-4.  "ParIso"   : Isosurfaces + 3D parametric surfaces
+4.  "ParIso"   : Isosurfaces + 3D parametric surfaces ("Iso3D" + "Param3D")
+## Mandatory parameters according to the mathematical object type:
+1. ### Mandatory parameters in "Iso3D", "Param3D" and "Param4D":
+ "Name" : The script name is required and must be unique to each script. It's used to identify a script when stored in a collection file.
+ "Component": A mathematical object can a composition of more than one mathematical definitions. To help identify each component in a set of mathematically defined surfaces,  you must give each component a name (not necessarily unique though).
+2. ### Mandatory parameters in "Iso3D":
+"Xmax", "Xmin", "Ymax", "Ymin", "Zmax", "Zmin" are required for the isosurface definition domain.
+3. ### Mandatory parameters in "Param3D":
 
-"Iso3D"
 <body>
 <center>
 <table>
