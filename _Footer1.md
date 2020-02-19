@@ -26,10 +26,9 @@ A parametric surface is the image of an open subset of the Euclidean plane (typi
 
 Specifically, a parametric surface in R^3 is given by three functions of two variables u and v, called parameters
 
-### Script example for a Parametric surface
+### Simple Script for a Parametric surface
 
 Parametric Equations for a surface with a sinusoidal curvature:
-
 
 >     {
 >       "Param3D": {
@@ -59,12 +58,11 @@ An implicit surface in a Euclidean space (or, more generally, in an affine space
 
     f ( x , y , z ) = 0. 
 
-### Script example for an implicit surface
+### Simple Script for an implicit surface
 
 Implicit Equations for a surface with a sinusoidal curvature:
->
->   {
->     "Iso3D": {
+>     {
+>       "Iso3D": {
 >         "Name": ["Sinus"],
 >         "Component": ["Sinus"],
 >         "Fxyz": ["sin(pi*((x)^2+(y)^2))/4+z"],
@@ -73,10 +71,23 @@ Implicit Equations for a surface with a sinusoidal curvature:
 >         "Ymax": ["1"],
 >         "Ymin": ["-1"],
 >         "Zmax": ["1"],
->         "Zmin": ["-1"]
+>         "Zmin": ["-1"],
+>       }
 >     }
->   }
 
+# MathMod scripts overview
+
+## Scripts file format
+MathMod scripts are in JSON file format.
+A JSON file is a file that stores simple data structures and objects in JavaScript Object Notation (JSON) format, which is a standard data interchange format. It is primarily used for transmitting data between a web application and a server.
+## Supported types of mathematical equations
+There are four major type of mathematical objects supported by MathMod:
+1.  "Iso3D"    : Isosurfaces
+2.  "Param3D"  : 3D parametric surfaces
+3.  "Param4D"  : 3D parametric surface
+4.  "ParIso"   : Isosurfaces + 3D parametric surfaces
+
+"Iso3D"
 <body>
 <center>
 <table>
