@@ -26,24 +26,6 @@ A parametric surface is the image of an open subset of the Euclidean plane (typi
 
 Specifically, a parametric surface in R^3 is given by three functions of two variables u and v, called parameters
 
-### Simple Script for a Parametric surface
-
-Parametric Equations for a surface with a sinusoidal curvature:
-
->     {
->       "Param3D": {
->         "Name": ["Sinus"],
->         "Component": ["Sinus"],
->         "Fx": ["u"],
->         "Fy": ["v"],
->         "Fz": ["-sin(pi*((u)^2+(v)^2))/3"],
->         "Umin": ["-1"],
->         "Umax": ["1"],
->         "Vmin": ["-1"],
->         "Vmax": ["1"]
->       }
->     }
-
 # Implicit function
 
 ### Introduction
@@ -58,7 +40,33 @@ An implicit surface in a Euclidean space (or, more generally, in an affine space
 
     f ( x , y , z ) = 0. 
 
-### Simple Script for an implicit surface
+# MathMod scripts overview
+
+## Scripts file format
+MathMod scripts are in JSON file format.
+A JSON file is a file that stores simple data structures and objects in JavaScript Object Notation (JSON) format, which is a standard data interchange format. It is primarily used for transmitting data between a web application and a server.
+## Supported types of mathematical equations
+There are four major type of mathematical objects supported by MathMod:
+1.  "Iso3D"    : Isosurfaces
+2.  "Param3D"  : 3D parametric surfaces
+3.  "Param4D"  : 3D parametric surface
+4.  "ParIso"   : Isosurfaces + 3D parametric surfaces ("Iso3D" + "Param3D")
+
+## Mandatory parameters according to the mathematical object type:
+1. ### Mandatory parameters for "Iso3D", "Param3D" and "Param4D":
+
+ * "Name" : The script name is required and must be unique to each script. It's used to identify a script when stored in a collection file.
+ * "Component": A mathematical object can a composition of more than one mathematical definitions. To help identify each component in a set of mathematically defined surfaces,  you must give each component a name (not necessarily unique though).
+
+2. ### Mandatory parameters for "Iso3D":
+ * "Fxyz" to stode the mathematical implicit equations
+ * "Xmax", "Xmin", "Ymax", "Ymin", "Zmax", "Zmin": The isosurfaces's definition domains.
+
+3. ### Mandatory parameters for "Param3D" and "Param4D":
+ * "Fx", "Fy" and "Fz": parametric equations in the 3D space. "Fw" is required as the fourth dimension ("Param4D")
+ * "Umax", "Umin", "Vmax", "Vmin": The definition domains for the parameters u and v.
+
+### Minimal Script example for isosurfaces:
 
 Implicit Equations for a surface with a sinusoidal curvature:
 >     {
@@ -74,25 +82,21 @@ Implicit Equations for a surface with a sinusoidal curvature:
 >         "Zmin": ["-1"],
 >       }
 >     }
+### Minimal Script example for Parametric surfaces:
+>     {
+>       "Param3D": {
+>         "Name": ["Sinus"],
+>         "Component": ["Sinus"],
+>         "Fx": ["u"],
+>         "Fy": ["v"],
+>         "Fz": ["-sin(pi*((u)^2+(v)^2))/3"],
+>         "Umin": ["-1"],
+>         "Umax": ["1"],
+>         "Vmin": ["-1"],
+>         "Vmax": ["1"]
+>       }
+>     }
 
-# MathMod scripts overview
-
-## Scripts file format
-MathMod scripts are in JSON file format.
-A JSON file is a file that stores simple data structures and objects in JavaScript Object Notation (JSON) format, which is a standard data interchange format. It is primarily used for transmitting data between a web application and a server.
-## Supported types of mathematical equations
-There are four major type of mathematical objects supported by MathMod:
-1.  "Iso3D"    : Isosurfaces
-2.  "Param3D"  : 3D parametric surfaces
-3.  "Param4D"  : 3D parametric surface
-4.  "ParIso"   : Isosurfaces + 3D parametric surfaces ("Iso3D" + "Param3D")
-## Mandatory parameters according to the mathematical object type:
-1. ### Mandatory parameters in "Iso3D", "Param3D" and "Param4D":
- "Name" : The script name is required and must be unique to each script. It's used to identify a script when stored in a collection file.
- "Component": A mathematical object can a composition of more than one mathematical definitions. To help identify each component in a set of mathematically defined surfaces,  you must give each component a name (not necessarily unique though).
-2. ### Mandatory parameters in "Iso3D":
-"Xmax", "Xmin", "Ymax", "Ymin", "Zmax", "Zmin" are required for the isosurface definition domain.
-3. ### Mandatory parameters in "Param3D":
 
 <body>
 <center>
