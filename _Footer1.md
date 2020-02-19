@@ -44,22 +44,22 @@ JSON objects are written in key/value pairs. Keys must be strings, and values mu
 There are four major type of mathematical objects supported by MathMod:
 1.  **"Iso3D"**    : Isosurfaces
 2.  **"Param3D"**  : 3D parametric surfaces
-3.  **"Param4D"**  : 3D parametric surface
+3.  **"Param4D"**  : 4D parametric surfaces
 4.  **"ParIso"**   : Isosurfaces + 3D parametric surfaces ("Iso3D" + "Param3D")
 
 ## 3. Mandatory Keys according to the mathematical object type:
 1. ### Mandatory Keys for "Iso3D", "Param3D" and "Param4D":
 
- * **"Name"** : The script name is required and must be unique to each script. It's used to identify a script when stored in a collection file.
+ * **"Name"** : The script name is required and must be unique for each script. It's used to identify a script when stored in a collection file.
  * **"Component"**: A mathematical object can a composition of more than one mathematical definitions. To help identify each component in a set of mathematically defined surfaces,  you must give each component a name (not necessarily unique though).
 
 2. ### Mandatory Keys for "Iso3D":
- * **"Fxyz"**: The actual implicit equations
- * **"Xmax", "Xmin", "Ymax", "Ymin", "Zmax", "Zmin"** : The isosurfaces's definition domains.
+ * **"Fxyz"**: implicit equations
+ * **"Xmax", "Xmin", "Ymax", "Ymin", "Zmax", "Zmin"** : Isosurface definition domain limits.
 
 3. ### Mandatory Keys for "Param3D" and "Param4D":
- * **"Fx", "Fy" , "Fz"**: parametric equations in the 3D space. **"Fw"** is required as the fourth dimension ("Param4D")
- * **"Umax", "Umin", "Vmax", "Vmin"**: The definition domains for the parameters u and v.
+ * **"Fx", "Fy" , "Fz"**: Parametric equations in the 3D space. **"Fw"** is required as the fourth dimension ("Param4D")
+ * **"Umax", "Umin", "Vmax", "Vmin"**: Domain limits for u and v parameters.
 
 4. ### Minimal Script examples for iso/parametric surfaces:
 
