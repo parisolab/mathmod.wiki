@@ -60,7 +60,7 @@ A JSON file is a file that stores simple data structures and objects in JavaScri
 
 JSON objects are written in key/value pairs. Keys must be strings, and values must be a valid JSON data type (string, number, object, array, boolean or null). Keys and values are separated by a colon. Each key/value pair is separated by a comma.
 
-## 2. Supported types of mathematical equations
+## 2. Supported mathematical objects:
 There are four major type of mathematical objects supported by MathMod:
 1.  **"Iso3D"**    : Isosurfaces
 2.  **"Param3D"**  : 3D parametric surfaces
@@ -82,7 +82,8 @@ There are four major type of mathematical objects supported by MathMod:
  * **"Fx", "Fy" , "Fz"**: Parametric equations in the 3D space. **"Fw"** is required as the fourth dimension ("Param4D")
  * **"Umax", "Umin", "Vmax", "Vmin"**: Domain limits for u and v parameters.
 
-5. ### Optional Keys:
+## 4. Optional Keys:
+
 * **"Funct"**: User defined functions.
 Example: 
 >     "Funct": ["Si=sinx", "Co=cos(y), "SC=Si(x,y,z,t)*Co(x,y,z,t)"]
@@ -105,14 +106,12 @@ Example:
 >     "Description": ["Blobby Torus by Abderrahman Taha 07/10/2019"]
 * ** _Any added new key will be simply ignored by MathMod unless it violates some syntax format rules for Objects in JSON_**
 
-
-6. ### Extra Keys:
+## 5. Texture and Pigment:
 * **"Noise"**: Noise function. MathMod supports two noise functions, Worley (NoiseW) and Perlin (NoiseP).
 >         "Noise": "NoiseP(x,y,z,Octaves,Lacunarity,Gain)"
 >         octaves: the number of levels of detail you want you perlin noise to have.
 >         lacunarity: number that determines how much detail is added or removed at each octave (adjusts frequency).
 >         Gain: number that determines how much each octave contributes to the overall shape (adjusts amplitude).
-
 
 >         "Noise": "NoiseW(x,y,z,(1),(2),(0))"
 * **"Texture"**: The texture generating function is evaluated over R^3 at each visible surface point of the model.
