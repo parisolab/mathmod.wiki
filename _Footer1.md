@@ -32,6 +32,26 @@ An implicit surface in a Euclidean space (or, more generally, in an affine space
 
     f ( x , y , z ) = 0. 
 
+## 3. Procedural texture
+In computer graphics, a procedural texture is a texture created using a mathematical description (i.e. an algorithm) rather than directly stored data. The advantage of this approach is low storage cost, unlimited texture resolution and easy texture mapping. These kinds of textures are often used to model surface or volumetric representations of natural elements such as wood, marble, granite, metal, stone, and others.
+
+### Solid texturing
+Solid texturing is a process where the texture generating function is evaluated over R^3 at each visible surface point of the model so the resulting material properties (like color, shininess or normal) depends only on their 3D position, not their parametrized 2D surface position like in traditional 2D texture mapping. Consequently, solid textures are unaffected by distortions of the surface parameter space, such as you might see near the poles of a sphere.
+Initially these functions were based on simple combination of procedural noise functions like Simplex noise or Perlin noise.
+
+### Cellular texturing
+Cellular texturing differs from the majority of other procedural texture generating techniques as it does not depend on noise functions as its basis, although it is often used to complement the technique. Cellular textures are based on feature points which are scattered over a three-dimensional space. These points are then used to split up the space into small, randomly tiled regions called cells. These cells often look like "lizard scales", "pebbles", or "flagstones". Even though these regions are discrete, the cellular basis function itself is continuous and can be evaluated anywhere in space. Worley noise is a common type of cellular texture
+
+### Perlin noise
+Perlin noise is a type of gradient noise developed by Ken Perlin in 1983 as a result of his frustration with the "machine-like" look of computer-generated imagery (CGI) at the time. He formally described his findings in a SIGGRAPH paper in 1985 called An image Synthesizer.
+
+### Worley noise
+Worley noise is a noise function introduced by Steven Worley in 1996. In computer graphics it is used to create procedural textures,[1] that is textures that are created automatically in arbitrary precision and do not have to be drawn by hand. Worley noise comes close to simulating textures of stone, water, or cell noise. 
+
+
+ref: https://en.wikipedia.org/wiki/Procedural_texture#Solid_texturing
+
+
 # MathMod scripts overview
 
 ## 1. Scripts file format
@@ -94,21 +114,101 @@ There are four major type of mathematical objects supported by MathMod:
 
 5. ### Optional Keys:
 * **"Funct"**: User defined functions.
-Example: "Funct": ["Si=sinx", "Co=cos(y), "SC=Si(x,y,z,t)*Co(x,y,z,t)"]
+Example: 
+>     "Funct": ["Si=sinx", "Co=cos(y), "SC=Si(x,y,z,t)*Co(x,y,z,t)"]
 
 * **"Const"**: User defined Constantes.
-Example: "Const": ["N=5", "P=pi/2", "E=N*P"]
+Example: 
+>     "Const": ["N=5", "P=pi/2", "E=N*P"]
 
 * **"Cnd"**: An implicit equation (according to x,y and z) to characterize a region in 3D space. The number of equations must be the same as the number of components.
-Example for an object including three components: "Cnd":["x>0", "", "y<0"]
+Example for an object including three components: 
+>     "Cnd":["x>0", "", "y<0"]
 
 * **"Grid"**: User defined grid values. The number of grid values is related to the number of components:
 Isosurfaces require one grid value for each component (ie: the same grid value for parameters "x", "y" and "z") but parametric surfaces require two (ie one for "u" and one for "v")
-Example for a parametric surface with one component: "Grid":["100", "150"]
+Example for a parametric surface with one component: 
+>     "Grid":["100", "150"]
 
 * **"Description"**: Gives some information about the script author, date of release... 
-Example: "Description": ["Blobby Torus by Abderrahman Taha 07/10/2019"]
+Example: 
+>     "Description": ["Blobby Torus by Abderrahman Taha 07/10/2019"]
 * ** _Any added new key will be simply ignored by MathMod unless it violates some syntax format rules for Objects in JSON_**
+
+
+6. ### Extra Keys:
+* **"Texture"**: Solid texturing is a process where the texture generating function is evaluated over R^3 at each visible surface point of the model so the resulting material properties (like color, shininess or normal) depends only on their 3D position, not their parametrized 2D surface position like in traditional 2D texture mapping.
+
+Example: 
+>     "Texture": {
+>         "Name": "Lines",
+>         "Noise": "NoiseW(x,y,z,(1),(2),(0))",
+>         "Colors": [
+>             "R=cos((x*x+y*y+z*z)*pi)",
+>             "G=cos((x*x+y*y+z*z)*pi)*cos(x*pi)",
+>             "B=sin(y*pi)*cos(x*pi)",
+>             "T=1"
+>         ]
+>     }
+
+* **"Pigment"**: Pigment definition
+>     "Pigment": {
+>         "Gradient": "3*atan((x*x*y*z)*pi)*cos(y*y*z*pi)",
+>         "Name": "Pigment",
+>         "Noise": "NoiseW(x,y,z,(1),(2),(0))",
+>         "Colors": [
+>             {
+>                 "Color": {
+>                     "Name": "Red",
+>                     "Vrgba": [
+>                         "V=2/10",
+>                         "R=9/10",
+>                         "G=9/10",
+>                         "B=4/10",
+>                         "A=1"
+>                     ]
+>                 }
+>             },
+>             {
+>                 "Color": {
+>                     "Name": "Red",
+>                     "Vrgba": [
+>                         "V=3/10",
+>                         "R=1",
+>                         "G=1/10",
+>                         "B=31/100",
+>                         "A=1"
+>                     ]
+>                 }
+>             },
+>             {
+>                 "Color": {
+>                     "Name": "Red",
+>                     "Vrgba": [
+>                         "V=6/10",
+>                         "R=1",
+>                         "G=7/10",
+>                         "B=1",
+>                         "A=1"
+>                     ]
+>                 }
+>             },
+>             {
+>                 "Color": {
+>                     "Name": "Red",
+>                     "Vrgba": [
+>                         "V=6/10",
+>                         "R=1",
+>                         "G=3/10",
+>                         "B=1/10",
+>                         "A=1"
+>                     ]
+>                 }
+>             }
+>         ]
+>     }
+
+
 
 
 <body>
