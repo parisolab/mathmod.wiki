@@ -52,7 +52,7 @@ Worley noise is a noise function introduced by Steven Worley in 1996. In compute
 ref: https://en.wikipedia.org/wiki/Procedural_texture#Solid_texturing
 
 
-# MathMod scripts overview
+# MathMod scripts
 
 ## 1. Scripts file format
 MathMod scripts are in JSON file format.
@@ -82,36 +82,6 @@ There are four major type of mathematical objects supported by MathMod:
  * **"Fx", "Fy" , "Fz"**: Parametric equations in the 3D space. **"Fw"** is required as the fourth dimension ("Param4D")
  * **"Umax", "Umin", "Vmax", "Vmin"**: Domain limits for u and v parameters.
 
-4. ### Minimal Script examples for iso/parametric surfaces:
-
->     {
->       "Iso3D": {
->         "Name": ["Sinus"],
->         "Component": ["Sinus"],
->         "Fxyz": ["sin(pi*((x)^2+(y)^2))/4+z"],
->         "Xmax": ["1"],
->         "Xmin": ["-1"],
->         "Ymax": ["1"],
->         "Ymin": ["-1"],
->         "Zmax": ["1"],
->         "Zmin": ["-1"],
->       }
->     }
-
->     {
->       "Param3D": {
->         "Name": ["Sinus"],
->         "Component": ["Sinus"],
->         "Fx": ["u"],
->         "Fy": ["v"],
->         "Fz": ["-sin(pi*((u)^2+(v)^2))/3"],
->         "Umin": ["-1"],
->         "Umax": ["1"],
->         "Vmin": ["-1"],
->         "Vmax": ["1"]
->       }
->     }
-
 5. ### Optional Keys:
 * **"Funct"**: User defined functions.
 Example: 
@@ -137,10 +107,14 @@ Example:
 
 
 6. ### Extra Keys:
-* **"Noise"**: Noise function. MathMod supports two noise functions, Worley (NoiseW) and Perlin (NoiseP) :
->         "Noise": "NoiseW(x,y,z,(1),(2),(0))"
+* **"Noise"**: Noise function. MathMod supports two noise functions, Worley (NoiseW) and Perlin (NoiseP).
 >         "Noise": "NoiseP(x,y,z,Octaves,Lacunarity,Gain)"
+>         octaves: the number of levels of detail you want you perlin noise to have.
+>         lacunarity: number that determines how much detail is added or removed at each octave (adjusts frequency).
+>         Gain: number that determines how much each octave contributes to the overall shape (adjusts amplitude).
 
+
+>         "Noise": "NoiseW(x,y,z,(1),(2),(0))"
 * **"Texture"**: The texture generating function is evaluated over R^3 at each visible surface point of the model.
 
 Example: 
@@ -155,10 +129,12 @@ Example:
 >         ]
 >     }
 
-* **"Pigment"**: Pigment definition. For each point on the 3D surface, the "Gradient" function is evaluated and 
- compared to the value of the first element in the "Vrgba" list (ie: "V=..."): if Gradient(x,y,z)< V[i] , color(x,y,z) = (R[i], G[i], B[i], A[i]) where "i" is the index of the "Color" object.
+* **"Pigment"**: Pigment definition. 
+
+For each point on the 3D surface, The pattern function gradient is evaluated (the result is a value from 0.0 to 1.0) and compared to the value of the first element in the "Vrgba" list (ie: "V=..."): if Gradient(x,y,z)< V[i] , color(x,y,z) = (R[i], G[i], B[i], A[i]) where "i" is the index of the "Color" object.
 In the example bellow, the gradient function is:  Gradient(x,y,z)=3*atan((x*x*y*z)*pi)*cos(y*y*z*pi);
-and V={2/10, 3/10, 5/10, 6/10} 
+and V={2/10, 3/10, 5/10}
+
 >     "Pigment": {
 >         "Gradient": "3*atan((x*x*y*z)*pi)*cos(y*y*z*pi)",
 >         "Name": "Pigment",
@@ -199,24 +175,45 @@ and V={2/10, 3/10, 5/10, 6/10}
 >                         "A=1"
 >                     ]
 >                 }
->             },
->             {
->                 "Color": {
->                     "Name": "Blue",
->                     "Vrgba": [
->                         "V=6/10",  //i=3
->                         "R=1",
->                         "G=1/10",
->                         "B=1",
->                         "A=1"
->                     ]
->                 }
 >             }
 >         ]
 >     }
 
+Ref: https://www.povray.org/documentation/view/3.6.1/335/
 
+# Script examples:
+1. * Object made out of two Isosurfaces:
+>     {
+>         "Iso3D": {
+>             "Description": ["Schwarz-Plan Intersection by Abderrahman Taha 20/02/2020"],
+>             "Cnd": ["(x-y-(3/2)*z<0)",""],
+>             "Const": ["A=4","B=6"],
+>             "Component": ["Schwarz","Plan"],
+>             "Grid": ["30","20"],
+>             "Fxyz": ["cos(x-4*sin(t*pi))+cos(y)+cos(z)","x-y-(3/2)*z-(1/100)"],
+>             "Name": ["Models_Intersection"],
+>             "Xmax": ["A+4*sin(t*pi)","B"],
+>             "Xmin": ["-A+4*sin(t*pi)","-B"],
+>             "Ymax": ["A","B"],
+>             "Ymin": ["-A","-B"],
+>             "Zmax": ["A","B"],
+>             "Zmin": ["-A","-B"]
+>         }
+>     }
 
+>     {
+>       "Param3D": {
+>         "Name": ["Sinus"],
+>         "Component": ["Sinus"],
+>         "Fx": ["u"],
+>         "Fy": ["v"],
+>         "Fz": ["-sin(pi*((u)^2+(v)^2))/3"],
+>         "Umin": ["-1"],
+>         "Umax": ["1"],
+>         "Vmin": ["-1"],
+>         "Vmax": ["1"]
+>       }
+>     }
 
 <body>
 <center>
