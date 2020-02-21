@@ -137,7 +137,11 @@ Example:
 
 
 6. ### Extra Keys:
-* **"Texture"**: Solid texturing is a process where the texture generating function is evaluated over R^3 at each visible surface point of the model so the resulting material properties (like color, shininess or normal) depends only on their 3D position, not their parametrized 2D surface position like in traditional 2D texture mapping.
+* **"Noise"**: Noise function. MathMod supports two noise functions, Worley (NoiseW) and Perlin (NoiseP) :
+>         "Noise": "NoiseW(x,y,z,(1),(2),(0))"
+>         "Noise": "NoiseP(x,y,z,Octaves,Lacunarity,Gain)"
+
+* **"Texture"**: The texture generating function is evaluated over R^3 at each visible surface point of the model.
 
 Example: 
 >     "Texture": {
@@ -151,20 +155,23 @@ Example:
 >         ]
 >     }
 
-* **"Pigment"**: Pigment definition
+* **"Pigment"**: Pigment definition. For each point on the 3D surface, the "Gradient" function is evaluated and 
+ compared to the value of the first element in the "Vrgba" list (ie: "V=..."): if Gradient(x,y,z)< V[i] , color(x,y,z) = (R[i], G[i], B[i], A[i]) where "i" is the index of the "Color" object.
+In the example bellow, the gradient function is:  Gradient(x,y,z)=3*atan((x*x*y*z)*pi)*cos(y*y*z*pi);
+and V={2/10, 3/10, 5/10, 6/10} 
 >     "Pigment": {
 >         "Gradient": "3*atan((x*x*y*z)*pi)*cos(y*y*z*pi)",
 >         "Name": "Pigment",
 >         "Noise": "NoiseW(x,y,z,(1),(2),(0))",
 >         "Colors": [
 >             {
->                 "Color": {
->                     "Name": "Red",
+>                 "Color": {  
+>                     "Name": "Gold",
 >                     "Vrgba": [
->                         "V=2/10",
+>                         "V=2/10",  //i=0
 >                         "R=9/10",
->                         "G=9/10",
->                         "B=4/10",
+>                         "G=7/10",
+>                         "B=1/10",
 >                         "A=1"
 >                     ]
 >                 }
@@ -173,7 +180,7 @@ Example:
 >                 "Color": {
 >                     "Name": "Red",
 >                     "Vrgba": [
->                         "V=3/10",
+>                         "V=3/10",  //i=1
 >                         "R=1",
 >                         "G=1/10",
 >                         "B=31/100",
@@ -183,24 +190,24 @@ Example:
 >             },
 >             {
 >                 "Color": {
->                     "Name": "Red",
+>                     "Name": "Green",
 >                     "Vrgba": [
->                         "V=6/10",
->                         "R=1",
+>                         "V=5/10",  //i=2
+>                         "R=1/10",
 >                         "G=7/10",
->                         "B=1",
+>                         "B=1/10",
 >                         "A=1"
 >                     ]
 >                 }
 >             },
 >             {
 >                 "Color": {
->                     "Name": "Red",
+>                     "Name": "Blue",
 >                     "Vrgba": [
->                         "V=6/10",
+>                         "V=6/10",  //i=3
 >                         "R=1",
->                         "G=3/10",
->                         "B=1/10",
+>                         "G=1/10",
+>                         "B=1",
 >                         "A=1"
 >                     ]
 >                 }
