@@ -131,7 +131,7 @@ Example:
 
 * **"Pigment"**: Pigment definition. 
 
-For each point on the 3D surface, The pattern function gradient is evaluated (the result is a value from 0.0 to 1.0) and compared to the value of the first element in the "Vrgba" list (ie: "V=..."): if Gradient(x,y,z)< V[i] , color(x,y,z) = (R[i], G[i], B[i], A[i]) where "i" is the index of the "Color" object.
+For each point on the 3D surface, The pattern function gradient is evaluated (the result is a value from 0.0 to 1.0) and compared to the value of the first element in the "Vrgba" list (ie: "V=..."): if Gradient(x,y,z) is less than V[i] , color(x,y,z) = (R[i], G[i], B[i], A[i]) where "i" is the index of the "Color" object.
 In the example bellow, the gradient function is:  Gradient(x,y,z)=3*atan((x*x*y*z)*pi)*cos(y*y*z*pi);
 and V={2/10, 3/10, 5/10}
 
