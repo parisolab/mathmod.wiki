@@ -129,10 +129,10 @@ Example:
 >     }
 
 * **"Pigment"**: Pigment definition. 
-
-For each point on the 3D surface, The pattern function gradient is evaluated (the result is a value from 0.0 to 1.0) and compared to the value of the first element in the "Vrgba" list (ie: "V=..."): if Gradient(x,y,z) is less than V[i] , color(x,y,z) = (R[i], G[i], B[i], A[i]) where "i" is the index of the "Color" object.
+Most of the color patterns do not use abrupt color changes of just two or three colors like those in the brick, checker or hexagon patterns. They instead use smooth transitions of many colors that gradually change from one point to the next. The colors are defined in a pigment modifier that describes how the pattern blends from one color to the next. 
+Each of the various pattern types available is in fact a mathematical function that takes any x, y, z location and turns it into a number. That number is used to specify what mix of colors to use from the color map: The pattern function gradient is evaluated and compared to the value of the first element in the "Vrgba" list (ie: "V=..."): if Gradient(x,y,z) is less than V[i] , color(x,y,z) = (R[i], G[i], B[i], A[i]) where "i" is the index of the "Color" object.
 In the example bellow, the gradient function is:  Gradient(x,y,z)=3*atan((x*x*y*z)*pi)*cos(y*y*z*pi);
-and V={2/10, 3/10, 5/10}
+and V={0/10, 3/10, 5/10}
 
 >     "Pigment": {
 >         "Gradient": "3*atan((x*x*y*z)*pi)*cos(y*y*z*pi)",
@@ -143,7 +143,7 @@ and V={2/10, 3/10, 5/10}
 >                 "Color": {  
 >                     "Name": "Gold",
 >                     "Vrgba": [
->                         "V=2/10",  //i=0
+>                         "V=0/10",  //i=0
 >                         "R=9/10",
 >                         "G=7/10",
 >                         "B=1/10",
