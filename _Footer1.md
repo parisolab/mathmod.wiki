@@ -297,6 +297,7 @@ Ref: https://www.povray.org/documentation/view/3.6.1/335/
  <li>
    <code>P6</code> : Cross section rotation angle (degrees) 
 </ul>
+Function use in "fhelix" and "Tori of helices" scripts
    </td>
   </tr>
 
