@@ -224,11 +224,13 @@ Ref: https://www.povray.org/documentation/view/3.6.1/335/
 <center><h1>Supported operators and mathematical functions: </h1></center>
 
 
-<p>The function string understood by mathMod is very similar (but not
+<p>The function string understood by MathMod is very similar (but not
 completely identical in all aspects) to mathematical expressions in the
 C/C++ languages.
 Arithmetic float expressions can be created from float literals, variables
 or functions using the following operators in this order of precedence:
+
+<p>MathMod supports these operators:
 
 <p><table border=2>
  <tr>
@@ -275,7 +277,7 @@ or functions using the following operators in this order of precedence:
 </table>
 
 
-<p>The class supports these functions:
+<p>MathMod supports these functions:
 
 <p><table border=2>
 <tr>
