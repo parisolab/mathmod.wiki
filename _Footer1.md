@@ -319,9 +319,10 @@ Ref: https://www.povray.org/documentation/view/3.6.1/335/
 
 </table>
 
-Ref: https://www.povray.org/documentation/view/3.6.1/448/
-http://www.econym.demon.co.uk/isotut/substitute.htm
-http://www.f-lohmueller.de/pov_tut/all_shapes/shapes940e.htm
+Ref: 
+1. https://www.povray.org/documentation/view/3.6.1/448/
+2. http://www.econym.demon.co.uk/isotut/substitute.htm
+3. http://www.f-lohmueller.de/pov_tut/all_shapes/shapes940e.htm
 
 <center><h1>Supported operators and mathematical functions: </h1></center>
 
