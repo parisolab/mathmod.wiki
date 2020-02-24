@@ -1,6 +1,6 @@
-# MathMod Overview 
+# MathMod Overview
 
-MathMod is a powerful yet easy to use mathematical software that allows you to perform complex 3D and 4D surface modeling and rendering. 
+MathMod is a powerful yet easy to use mathematical software that allows you to perform complex 3D and 4D surface modeling and rendering.
 MathMod support implicit and parametric surfaces and offers a very large database of model samples that can be generated with it. Apart from visualizing the actual shape, you are also free to edit the scripts and equations in order to understand how each parameter influences and reshapes the model.
 
 MathMod allows you to play and learn, as well as generate objects which you can then export to OBJ format and use with a multitude of 3D mesh modeling program such as Blender, Meshlab...
@@ -12,11 +12,11 @@ Moreover, MathMod can also be used to generate animations that showcase how the 
 ### Introduction
 In mathematics, a parametric equation defines a group of quantities as functions of one or more independent variables called parameters. Parametric equations are commonly used to express the coordinates of the points that make up a geometric object such as a curve or surface, in which case the equations are collectively called a parametric representation or parameterization (alternatively spelled as parametrisation) of the object.
 
-For example, the equations : x = cos(t) y = sin(t) 
+For example, the equations : x = cos(t) y = sin(t)
 
 form a parametric representation of the unit circle, where t is the parameter: A point (x, y) is on the unit circle if and only if there is a value of t such that these two equations generate that point.
 
-In addition to curves and surfaces, parametric equations can describe manifolds and algebraic varieties of higher dimension, with the number of parameters being equal to the dimension of the manifold or variety, and the number of equations being equal to the dimension of the space in which the manifold or variety is considered. 
+In addition to curves and surfaces, parametric equations can describe manifolds and algebraic varieties of higher dimension, with the number of parameters being equal to the dimension of the manifold or variety, and the number of equations being equal to the dimension of the space in which the manifold or variety is considered.
 
 ### Parametric surface
 
@@ -24,13 +24,13 @@ A parametric surface is the image of an open subset of the Euclidean plane (typi
 
 ## 2. Implicit function
 ### introduction
-In mathematics, an implicit equation is a relation of the form R ( x 1 , … , x n ) = 0 , where R is a function of several variables (often a polynomial). 
+In mathematics, an implicit equation is a relation of the form R ( x 1 , … , x n ) = 0 , where R is a function of several variables (often a polynomial).
 
-For example, the implicit equation of the unit circle is x 2 + y 2 − 1 = 0 . 
+For example, the implicit equation of the unit circle is x 2 + y 2 − 1 = 0 .
 ### Implicit surface
 An implicit surface in a Euclidean space (or, more generally, in an affine space) of dimension 3 is the set of the common zeros of a differentiable function of three variables
 
-    f ( x , y , z ) = 0. 
+    f ( x , y , z ) = 0.
 
 ## 3. Procedural texture
 In computer graphics, a procedural texture is a texture created using a mathematical description (i.e. an algorithm) rather than directly stored data. The advantage of this approach is low storage cost, unlimited texture resolution and easy texture mapping. These kinds of textures are often used to model surface or volumetric representations of natural elements such as wood, marble, granite, metal, stone, and others.
@@ -46,7 +46,7 @@ Cellular texturing differs from the majority of other procedural texture generat
 Perlin noise is a type of gradient noise developed by Ken Perlin in 1983 as a result of his frustration with the "machine-like" look of computer-generated imagery (CGI) at the time. He formally described his findings in a SIGGRAPH paper in 1985 called An image Synthesizer.
 
 ### Worley noise
-Worley noise is a noise function introduced by Steven Worley in 1996. In computer graphics it is used to create procedural textures,[1] that is textures that are created automatically in arbitrary precision and do not have to be drawn by hand. Worley noise comes close to simulating textures of stone, water, or cell noise. 
+Worley noise is a noise function introduced by Steven Worley in 1996. In computer graphics it is used to create procedural textures,[1] that is textures that are created automatically in arbitrary precision and do not have to be drawn by hand. Worley noise comes close to simulating textures of stone, water, or cell noise.
 
 
 ref: https://en.wikipedia.org/wiki/Procedural_texture#Solid_texturing
@@ -85,24 +85,24 @@ There are four major type of mathematical objects supported by MathMod:
 ## 4. Optional Keys:
 
 * **"Funct"**: User defined functions.
-Example: 
+Example:
 >     "Funct": ["Si=sinx", "Co=cos(y), "SC=Si(x,y,z,t)*Co(x,y,z,t)"]
 
 * **"Const"**: User defined Constantes.
-Example: 
+Example:
 >     "Const": ["N=5", "P=pi/2", "E=N*P"]
 
 * **"Cnd"**: An implicit equation (according to x,y and z) to characterize a region in 3D space. The number of equations must be the same as the number of components.
-Example for an object including three components: 
+Example for an object including three components:
 >     "Cnd":["x>0", "", "y<0"]
 
 * **"Grid"**: User defined grid values. The number of grid values is related to the number of components:
 Isosurfaces require one grid value for each component (ie: the same grid value for parameters "x", "y" and "z") but parametric surfaces require two (ie one for "u" and one for "v")
-Example for a parametric surface with one component: 
+Example for a parametric surface with one component:
 >     "Grid":["100", "150"]
 
-* **"Description"**: Gives some information about the script author, date of release... 
-Example: 
+* **"Description"**: Gives some information about the script author, date of release...
+Example:
 >     "Description": ["Blobby Torus by Abderrahman Taha 07/10/2019"]
 * ** _Any added new key will be simply ignored by MathMod unless it violates some syntax format rules for Objects in JSON_**
 
@@ -116,7 +116,7 @@ Example:
 >         "Noise": "NoiseW(x,y,z,(1),(2),(0))"
 * **"Texture"**: The texture generating function is evaluated over R^3 at each visible surface point of the model.
 
-Example: 
+Example:
 >     "Texture": {
 >         "Name": "Lines",
 >         "Noise": "NoiseW(x,y,z,(1),(2),(0))",
@@ -128,8 +128,8 @@ Example:
 >         ]
 >     }
 
-* **"Pigment"**: Pigment definition. 
-Most of the color patterns do not use abrupt color changes of just two or three colors like those in the brick, checker or hexagon patterns. They instead use smooth transitions of many colors that gradually change from one point to the next. The colors are defined in a pigment modifier that describes how the pattern blends from one color to the next. 
+* **"Pigment"**: Pigment definition.
+Most of the color patterns do not use abrupt color changes of just two or three colors like those in the brick, checker or hexagon patterns. They instead use smooth transitions of many colors that gradually change from one point to the next. The colors are defined in a pigment modifier that describes how the pattern blends from one color to the next.
 Each of the various pattern types available is in fact a mathematical function that takes any x, y, z location and turns it into a number. That number is used to specify what mix of colors to use from the color map: The pattern function gradient is evaluated and compared to the value of the first element in the "Vrgba" list (ie: "V=..."): if Gradient(x,y,z) is less than V[i] , color(x,y,z) = (R[i], G[i], B[i], A[i]) where "i" is the index of the "Color" object.
 In the example bellow, the gradient function is:  Gradient(x,y,z)=3*atan((x*x*y*z)*pi)*cos(y*y*z*pi);
 and V={0/10, 3/10, 5/10}
@@ -140,7 +140,7 @@ and V={0/10, 3/10, 5/10}
 >         "Noise": "NoiseW(x,y,z,(1),(2),(0))",
 >         "Colors": [
 >             {
->                 "Color": {  
+>                 "Color": {
 >                     "Name": "Gold",
 >                     "Vrgba": [
 >                         "V=0/10",  //i=0
@@ -430,8 +430,6 @@ or functions using the following operators in this order of precedence:
 </table>
 
 
-
-
 <body>
 <center>
 <table>
@@ -439,139 +437,13 @@ or functions using the following operators in this order of precedence:
 
 <center><h1>MathMod Features</h1></center>
 <ol>
-  <li>
-.
-  </li>
-  <li>
-.
-</li>
+  <li> </li>
+  <li> </li>
 </ol>
 
-
 <center><h1>MathMod Usage </h1></center>
- 
+
 <center><h1>MathMod Overview </h1></center>
-
-<center><h1>Supported mathematical functions: </h1></center>
-<br>
-<b>
-<center>
-
-<table border="0" cellspacing="1" cellpadding="2" width="50%" bgcolor="#CCCCCC">
-          <tr bgcolor="#CCAAAA"> 
-            <td width="225" style="background-color: #00CC99">Function</td>
-            <td width="91" style="background-color: #00CC99">Symbol</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Sine</td>
-            <td width="91">sin()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Cosine</td>
-            <td width="91">cos()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Tangent</td>
-            <td width="91">tan()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Arc Sine</td>
-            <td width="91">asin()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Arc Cosine</td>
-            <td width="91">acos()</td>
-            </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Arc Tangent</td>
-            <td width="91">atan()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Hyperbolic Sine</td>
-            <td width="91">sinh()</td>
-            </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Hyperbolic Cosine</td>
-            <td width="91">cosh()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Hyperbolic Tangent</td>
-            <td width="91">tanh()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Inverse Hyperbolic Sine</td>
-            <td width="91">asinh()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Inverse Hyperbolic Cosine</td>
-            <td width="91">acosh()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Inverse Hyperbolic Tangent</td>
-            <td width="91">atanh()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Natural Logarithm</td>
-            <td width="91">log()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Logarithm base 10</td>
-            <td width="91">log10()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Angle</td>
-            <td width="91">angle()</td>
-            </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Absolute Value / Magnitude</td>
-            <td width="91">abs()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Secant (equivalent to 1/cos()).</td>
-            <td width="91">sec()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Cscant (equivalent to 1/sin()).</td>
-            <td width="91">csc()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Cotant (equivalent to 1/tan()).</td>
-            <td width="91">cot()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Modulus</td>
-            <td width="91">mod()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF">
-            <td width="225">Square Root</td>
-            <td width="91">sqrt()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225"> Exponential</td>
-            <td width="91">exp()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF">
-            <td width="225">Min(A,B)</td>
-            <td width="91">min(A,B)</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Max(A,B)</td>
-            <td width="91">max(A,B)</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Rounds to the closest integer</td>
-            <td width="91">int()</td>
-          </tr>
-          <tr bgcolor="#FFFFFF"> 
-            <td width="225">Constants</td>
-            <td width="91">pi</td>
-          </tr> 
-        </table>
-</center>
-</b>
-<br>
-
-<center><h1>User defined functions :</h1></center>
 
 <center><h1>Animation and Morph : </h1></center>
 
