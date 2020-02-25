@@ -1,15 +1,16 @@
 
-<div style="text-align: center;">MathMod An Interactive Plotting Program</div>
+# <div style="text-align: center;">MathMod An Interactive Plotting Program</div>
 
 
 # MathMod 
 
-MathMod is a powerful yet easy to use mathematical software that allows you to perform complex 3D and 4D surface modeling and rendering.
-MathMod support implicit and parametric surfaces and offers a very large database of model samples that can be generated with it. Apart from visualizing the actual shape, you are also free to edit the scripts and equations in order to understand how each parameter influences and reshapes the model.
+MathMod is a portable interactive plotting and graphing program for Windows, Linux, MacOSX and many other platforms.
 
-MathMod allows you to play and learn, as well as generate objects which you can then export to OBJ format and use with a multitude of 3D mesh modeling program such as Blender, Meshlab...
+MathMod allows to plot complex 3D mathematical surfaces, described by implicit or parametric equations, and offers a very large database of model samples that can be generated with it. 
 
-Moreover, MathMod can also be used to generate animations that showcase how the model morphs as it is given new parameters to work with.
+Apart from visualizing the actual shape, you are also free to edit the scripts and equations in order to understand how each parameter influences and reshapes the model.
+
+Moreover, it allows to export it's mathematical models to OBJ format and generate animations that showcase how the model morphs as it is given new parameters to work with.
 
 # Supported types of mathematical equations
 ## 1. Parametric equation
