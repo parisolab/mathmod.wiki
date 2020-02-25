@@ -39,7 +39,7 @@ Moreover, it allows to export it's mathematical models to OBJ format and generat
 
 
 
-# Introduction to Parametric and Implicit Equations
+# Introduction to Parametric/Implicit Equations and Procedural textures
 ## 1. Parametric equation
 ### Introduction
 In mathematics, a parametric equation defines a group of quantities as functions of one or more independent variables called parameters. Parametric equations are commonly used to express the coordinates of the points that make up a geometric object such as a curve or surface, in which case the equations are collectively called a parametric representation or parameterization (alternatively spelled as parametrisation) of the object.
@@ -375,7 +375,7 @@ C/C++ languages.
 Arithmetic float expressions can be created from float literals, variables
 or functions using the following operators in this order of precedence:
 
-<p>MathMod supports these operators:
+<p>List of mathematic operators
 
 <p><table border=2>
  <tr>
@@ -422,7 +422,7 @@ or functions using the following operators in this order of precedence:
 </table>
 
 
-<p>MathMod supports these functions:
+<p>List of mathematical functions:
 
 <p><table border=2>
 <tr>
