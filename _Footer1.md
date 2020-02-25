@@ -1,4 +1,8 @@
-# MathMod Overview
+
+<div style="text-align: center;">MathMod An Interactive Plotting Program</div>
+
+
+# MathMod 
 
 MathMod is a powerful yet easy to use mathematical software that allows you to perform complex 3D and 4D surface modeling and rendering.
 MathMod support implicit and parametric surfaces and offers a very large database of model samples that can be generated with it. Apart from visualizing the actual shape, you are also free to edit the scripts and equations in order to understand how each parameter influences and reshapes the model.
