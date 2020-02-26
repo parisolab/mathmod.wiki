@@ -1,4 +1,3 @@
-
 <p align="center">MathMod
 An Interactive Plotting Program</p>
 
