@@ -1,4 +1,7 @@
-<center><font size="20"> MathMod : An Interactive Plotting Program</font></center>
+<!DOCTYPE html>
+<html>
+<body>
+<center><font size="20">MathMod: An Interactive Plotting Program</font></center>
 
 <img src="https://a.fsdn.com/con/app/proj/mathmod/screenshots/Screen%20Shot%202019-04-24%20at%205.20.26%20AM.png/max/max/1"> 
 
@@ -634,18 +637,15 @@ or functions using the following operators in this order of precedence:
 </tr>
 </table>
 
+Ref: <ol>
+<li><a href="https://en.wikipedia.org/wiki/Procedural_texture#Solid_texturing">Solid_texturing</a></li>
+<li><a href="https://www.povray.org/documentation/view/3.6.1/335/">Povray documentation</a></li>
+<li><a href="https://www.povray.org/documentation/view/3.6.1/448/">Povray Internal functions</a></li>
+<li><a href="http://www.econym.demon.co.uk/isotut/substitute.htm">Isosurfaces tutorial</a></li>
+<li><a href="http://www.f-lohmueller.de/pov_tut/all_shapes/shapes940e.htm">Povray scripts</a></li>
+<li><a href="http://warp.povusers.org/FunctionParser/fparser.html">Warp's FunctionParser</a></li>
+</ol>
 
-Ref: 
-1. https://en.wikipedia.org/wiki/Procedural_texture#Solid_texturing
-2. https://www.povray.org/documentation/view/3.6.1/335/
-3. https://www.povray.org/documentation/view/3.6.1/448/
-4. http://www.econym.demon.co.uk/isotut/substitute.htm
-5. http://www.f-lohmueller.de/pov_tut/all_shapes/shapes940e.htm
-6. http://warp.povusers.org/FunctionParser/fparser.html
-
-
-
-<body>
 <center>
 <table>
 <td width="690">
@@ -662,4 +662,6 @@ Ref:
 </td>
 </table>
 </center>
+
 </body>
+</html>
