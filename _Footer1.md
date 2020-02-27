@@ -90,7 +90,7 @@ Cellular textures are based on feature points which are scattered over a three-d
 </li>
 </ol>
 <a name="MathMod_scripts"></a>
-<h1> MathMod scripts</h1>
+<h2> MathMod scripts</h2>
 <a name="Scripts_format"></a>
 <ol>
 <li>
@@ -167,7 +167,6 @@ User defined functions. Example:
 <br> <code>"Funct": ["Si=sinx", "Co=cos(y), "SC=Si(x,y,z,t)*Co(x,y,z,t)"]</code>
 </td>
 </tr>
-
 <tr>
 <td><code>"Const"</code></td>
 <td>
@@ -175,7 +174,6 @@ User defined Constantes. Example:
 <br><code>"Const": ["N=5", "P=pi/2", "E=N*P"]</code>
 </td>
 </tr>
-
 <tr>
 <td><code>"Cnd"</code></td>
 <td>
@@ -196,7 +194,6 @@ Example for a parametric surface with one component:
 <br> See the "Models_Intersection" script
 </td>
 </tr>
-
 <tr>
 <td><code>"Sliders"</code></td>
 <td>
@@ -217,7 +214,6 @@ Sliders are useful for interactive modification of one or more parameter used in
 <br> Function used in the "The_Dome_v1" script
 </td>
 </tr>
-
 <tr>
 <td><code>"Description"</code></td>
 <td>
@@ -225,13 +221,13 @@ User defined functions. Example:
 <br><code>"Description": ["Blobby Torus by Abderrahman Taha 07/10/2019"]</code>
 </td>
 </tr>
-
 </table>
 </li>
 <em>Any added new key will be simply ignored by MathMod unless it violates some syntax format rules for Objects in JSON</em>
-</ol>
+
 <a name="Texture_Pigment"></a>
-<h3>Texture and Pigment:</h>
+<li>
+<h3>Texture and Pigment:</h3>
 <ol>
 <a name="Texture"></a>
 <li>
@@ -277,8 +273,9 @@ Each of the various pattern types available is in fact a mathematical function t
      ]
 }</pre>
 </li>
-
+</ol>
 <a name="Script_example"></a>
+<li>
 <h2> Script example:</h2>
 A Pariso Object made out of two Isosurfaces and one parametric surface:</br>
 <pre>
@@ -318,6 +315,8 @@ A Pariso Object made out of two Isosurfaces and one parametric surface:</br>
   ]
 }
 </pre>
+</li>
+</ol>
 
 <center><h1>MathMod internal functions: </h1></center>
 <p><table border=2>
