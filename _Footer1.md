@@ -1,27 +1,25 @@
-<p align="center">MathMod
-An Interactive Plotting Program</p>
+<center><font size="20"> MathMod : An Interactive Plotting Program</font></center>
 
-![](https://a.fsdn.com/con/app/proj/mathmod/screenshots/Screen%20Shot%202019-04-24%20at%205.20.26%20AM.png/max/max/1)
-<h1>MathMod</h1>
+<img src="https://a.fsdn.com/con/app/proj/mathmod/screenshots/Screen%20Shot%202019-04-24%20at%205.20.26%20AM.png/max/max/1"> 
+
 <h2>Copyright</h2>
 
-    Copyright (C) 2020 by Abderrahman Taha                        
+<pre>Copyright (C) 2020 by Abderrahman Taha                        
 
-    This program is free software; you can redistribute it and/or modify  
-    it under the terms of the GNU General Public License as published by  
-    the Free Software Foundation; either version 2 of the License, or     
-    (at your option) any later version.                                   
+This program is free software; you can redistribute it and/or modify  
+it under the terms of the GNU General Public License as published by  
+the Free Software Foundation; either version 2 of the License, or     
+(at your option) any later version.                                   
 
+This program is distributed in the hope that it will be useful,       
+but WITHOUT ANY WARRANTY; without even the implied warranty of        
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the         
+GNU General Public License for more details.                          
 
-    This program is distributed in the hope that it will be useful,       
-    but WITHOUT ANY WARRANTY; without even the implied warranty of        
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the         
-    GNU General Public License for more details.                          
-
-    You should have received a copy of the GNU General Public License     
-    along with this program; if not, write to the                         
-    Free Software Foundation, Inc.,                                       
-    51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA            
+You should have received a copy of the GNU General Public License     
+along with this program; if not, write to the                         
+Free Software Foundation, Inc.,                                       
+51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA</pre>         
 
 <h2>Introduction</h2>
 
@@ -221,11 +219,9 @@ User defined functions. Example:
      "T=1"
 }</pre>
 
-* **"Pigment"**: Pigment definition.
-Most of the color patterns do not use abrupt color changes of just two or three colors like those in the brick, checker or hexagon patterns. They instead use smooth transitions of many colors that gradually change from one point to the next. The colors are defined in a pigment modifier that describes how the pattern blends from one color to the next.
-Each of the various pattern types available is in fact a mathematical function that takes any x, y, z location and turns it into a number. That number is used to specify what mix of colors to use from the color map: The pattern function gradient is evaluated and compared to the value of the first element in the "Vrgba" list (ie: "V=..."): if Gradient(x,y,z) is less than V[i] , color(x,y,z) = (R[i], G[i], B[i], A[i]) where "i" is the index of the "Color" object.
-In the example bellow, the gradient function is:  Gradient(x,y,z)=3*atan((x*x*y*z)*pi)*cos(y*y*z*pi);
-and V={0/10, 3/10, 5/10}
+<b>"Pigment"</b>: Pigment definition.<br>
+Most of the color patterns do not use abrupt color changes of just two or three colors like those in the brick, checker or hexagon patterns. They instead use smooth transitions of many colors that gradually change from one point to the next. The colors are defined in a pigment modifier that describes how the pattern blends from one color to the next.<br>
+Each of the various pattern types available is in fact a mathematical function that takes any x, y, z location and turns it into a number. That number is used to specify what mix of colors to use from the color map: The pattern function gradient is evaluated and compared to the value of the first element in the "Vrgba" list (ie: "V=..."): if Gradient(x,y,z) is less than V[i] , color(x,y,z) = (R[i], G[i], B[i], A[i]) where "i" is the index of the "Color" object. Example : <br>
 
 <pre>"Pigment": {
          "Gradient": "3*atan((x*x*y*z)*pi)*cos(y*y*z*pi)",
@@ -254,45 +250,45 @@ and V={0/10, 3/10, 5/10}
 }</pre>
 
 
-# Script example:
- * A Pariso Object made out of two Isosurfaces and one parametric surface:
->     {
->         "Name": "Pariso_01",
->         "ParIso": [
->     {
->         "Iso3D": {
->             "Description": ["Schwarz-Plan Intersection by Abderrahman Taha 20/02/2020"],
->             "Cnd": ["(x-y-(3/2)*z<0)",""],
->             "Const": ["A=4","B=6"],
->             "Component": ["Schwarz","Plan"],
->             "Grid": ["30","20"],
->             "Fxyz": ["cos(x-4*sin(t*pi))+cos(y)+cos(z)","x-y-(3/2)*z-(1/100)"],
->             "Name": ["Models_Intersection"],
->             "Xmax": ["A+4*sin(t*pi)","B"],
->             "Xmin": ["-A+4*sin(t*pi)","-B"],
->             "Ymax": ["A","B"],
->             "Ymin": ["-A","-B"],
->             "Zmax": ["A","B"],
->             "Zmin": ["-A","-B"]
->         }
->     }
->     ,
->     {
->       "Param3D": {
->         "Name": ["Sinus"],
->         "Component": ["Sinus"],
->         "Fx": ["u"],
->         "Fy": ["v"],
->         "Fz": ["-sin(pi*((u)^2+(v)^2))/3"],
->         "Umin": ["-1"],
->         "Umax": ["1"],
->         "Vmin": ["-1"],
->         "Vmax": ["1"]
->       }
->     }
->     ]
->     }
-
+<h1> Script example:</h1>
+A Pariso Object made out of two Isosurfaces and one parametric surface:</br>
+<pre>
+{
+   "Name": "Pariso_01",
+   "ParIso": [
+      {
+        "Iso3D": {
+             "Description": ["Schwarz-Plan Intersection by Abderrahman Taha 20/02/2020"],
+             "Cnd": ["(x-y-(3/2)*z<0)",""],
+             "Const": ["A=4","B=6"],
+             "Component": ["Schwarz","Plan"],
+             "Grid": ["30","20"],
+             "Fxyz": ["cos(x-4*sin(t*pi))+cos(y)+cos(z)","x-y-(3/2)*z-(1/100)"],
+             "Name": ["Models_Intersection"],
+             "Xmax": ["A+4*sin(t*pi)","B"],
+             "Xmin": ["-A+4*sin(t*pi)","-B"],
+             "Ymax": ["A","B"],
+             "Ymin": ["-A","-B"],
+             "Zmax": ["A","B"],
+             "Zmin": ["-A","-B"]
+         }
+     },
+     {
+       "Param3D": {
+         "Name": ["Sinus"],
+         "Component": ["Sinus"],
+         "Fx": ["u"],
+         "Fy": ["v"],
+         "Fz": ["-sin(pi*((u)^2+(v)^2))/3"],
+         "Umin": ["-1"],
+         "Umax": ["1"],
+         "Vmin": ["-1"],
+         "Vmax": ["1"]
+       }
+     }
+  ]
+}
+</pre>
 
 <center><h1>MathMod internal functions: </h1></center>
 <p><table border=2>
