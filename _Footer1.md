@@ -24,7 +24,7 @@
  <li><a href="#MathMod_scripts">MathMod scripts</a>
  <ol>
  <li><a href="#Scripts_format">Scripts file format</a>
- <li><a href="#Supported_object">Supported mathematical objects</a>
+ <li><a href="#Supported_objects">Supported mathematical objects</a>
  <li><a href="#Mandatory_Keys">Mandatory Keys</a>
  <li><a href="#Optional_Keys">Optional Keys</a>
  <li><a href="#Texture_Pigment">Texture and Pigment</a>
