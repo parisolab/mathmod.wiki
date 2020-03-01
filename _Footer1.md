@@ -7,6 +7,7 @@
 <h2>Table of contents:</h2>
 <ul>
  <li><a href="#Copyright">Copyright</a>
+ <li><a href="#Download">Download</a>
  <li><a href="#Introduction">Introduction</a>
  <li><a href="#Assistance">Seeking-assistance</a>
  <li><a href="#IntroductionPariso">Introduction to Parametric/Implicit Equations</a>
@@ -70,7 +71,6 @@
 
 <li><a href="#Installation">Installation</a>
 
-<li><a href="#Download">Download</a>
 </ol>
 
 </ul>
@@ -95,7 +95,16 @@ You should have received a copy of the GNU General Public License
 along with this program; if not, write to the                         
 Free Software Foundation, Inc.,                                       
 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA</pre>
-    
+
+<a name="Download"></a>
+<h2>Download</h2>
+Official websites:<br>
+<ol>
+ <li><a href=https://github.com/parisolab/mathmod/releases>GitHub</a></li>
+ <li><a href=https://sourceforge.net/projects/mathmod/>SourceForge</a></li>
+</ol>
+
+
 <a name="Introduction"></a>
 <h2>Introduction</h2>
 
@@ -781,16 +790,6 @@ or functions using the following operators in this order of precedence:
 
 <a name="Installation"></a>
 <h2>Installation</h2>
-
-<a name="Download"></a>
-<h2>Download</h2>
-Official websites:<br>
-<ol>
- <li><a href=https://github.com/parisolab/mathmod/releases>GitHub</a></li>
- <li><a href=https://sourceforge.net/projects/mathmod/>SourceForge</a></li>
-</ol>
-
-
 
 
 
