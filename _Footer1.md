@@ -101,7 +101,7 @@ Primary download sites on SourceForge and GitHub:<br>
 This release contains :
 <ol>
   <li>Bug-fixes, new integrated scripts and major changes to MathMod's core program and internal functionalities.</li>
- <li>Support for complex mathematical objects involving a mixture of parametric and implicit surfaces.</li>
+ <li>Support for complex mathematical objects made up of parametric and implicit surfaces.</li>
  <li>More efficient use of the system resources (memory & cpu).</li>
  <li>Added 10 new scripts: "NKlein_wire_02", "Triaxial weave", "Icosahedral_crystal", "CSG", "Moebius_Strip", "Wonder_Tree", "Happy_New_Year", "Trefoil_knot", "patriceJ",  "Clebsch_01".</li>
  <li>Added documentation (version 1.0)</li>
