@@ -34,13 +34,8 @@
  <li><a href="#Pigment">Pigment object</a> 
  </ol>
 </ol>
-
-
-
-
 <li><a href="#GUI">MathMod's GUI Reference</a>
 <ol>
-
 <li><a href="#Configuration">Configuring MathMod</a>
 <ol>
   <li><a href="#General">General Configuration</a>
@@ -48,7 +43,6 @@
   <li><a href="#Colors">Colors Configuration</a>
   <li><a href="#Theme">Theme Configuration</a>
 </ol>
-
 <li><a href="#Menu">Menu Items</a>
 <ol>
   <li><a href="#ProjectMenu">The Project Menu</a>
@@ -56,7 +50,6 @@
   <li><a href="#ExportMenu">The Export Menu</a>
   <li><a href="#HelpMenu">The Help Menu</a>
 </ol>
-
 <li><a href="#TabbedPages">Tabbed pages</a>
 <ol>
   <li><a href="#ModelDetails">The "Model Details" page</a>
@@ -66,13 +59,9 @@
   <li><a href="#Sliders">The "Sliders" page</a>
 </ol>
 
-
 <li><a href="#Developer">Developer's Guide to MathMod</a>
-
 <li><a href="#Installation">Installation</a>
-
 </ol>
-
 </ul>
 
 
@@ -98,7 +87,7 @@ Free Software Foundation, Inc.,
 
 <a name="Download"></a>
 <h2>Download</h2>
-Official websites:<br>
+Primary download sites on SourceForge and GitHub:<br>
 <ol>
  <li><a href=https://github.com/parisolab/mathmod/releases>GitHub</a></li>
  <li><a href=https://sourceforge.net/projects/mathmod/>SourceForge</a></li>
