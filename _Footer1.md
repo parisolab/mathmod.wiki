@@ -8,6 +8,7 @@
 <ul>
  <li><a href="#Copyright">Copyright</a>
  <li><a href="#Download">Download</a>
+ <li><a href="#Release">Release Notes</a>
  <li><a href="#Introduction">Introduction</a>
  <li><a href="#Assistance">Seeking-assistance</a>
  <li><a href="#IntroductionPariso">Introduction to Parametric/Implicit Equations</a>
@@ -87,11 +88,26 @@ Free Software Foundation, Inc.,
 
 <a name="Download"></a>
 <h2>Download</h2>
+<h3><b>Current MathMod version is 10.0</b></h3>
 Primary download sites on SourceForge and GitHub:<br>
 <ol>
  <li><a href=https://github.com/parisolab/mathmod/releases>GitHub</a></li>
  <li><a href=https://sourceforge.net/projects/mathmod/>SourceForge</a></li>
 </ol>
+
+<a name="Release"></a>
+<h2>Release Notes</h2>
+<i><h3>MathMod Version 10.0 Release Notes</h3></i>
+This release contains :
+<ol>
+  <li>Bug-fixes, new integrated scripts and major changes to MathMod's core program and internal functionalities.</li>
+ <li>Support for complex mathematical objects involving a mixture of parametric and implicit surfaces.</li>
+ <li>More efficient use of the system resources (memory & cpu).</li>
+ <li>Added 10 new scripts: "NKlein_wire_02", "Triaxial weave", "Icosahedral_crystal", "CSG", "Moebius_Strip", "Wonder_Tree", "Happy_New_Year", "Trefoil_knot", "patriceJ",  "Clebsch_01".</li>
+ <li>Added documentation (version 1.0)</li>
+ <li>For a complete list of changes made during the course of development, please visit: https://github.com/parisolab/mathmod/milestone/1</li>
+</ol>
+Release Notes date: 02-March-2019 
 
 
 <a name="Introduction"></a>
