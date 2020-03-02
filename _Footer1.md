@@ -765,13 +765,13 @@ Note: Parameters values altered from the GUI won't be available on other MathMod
         "ParMaxGrid": 5000,
         "InitParGrid": 50
     }</code></td>
-  <td></td>
+  <td><a href="images/Modeldetails/iso3.png">image</a></td>
  </tr>
  <tr>
   <td><code>"StartOptions": {
         "Model": "CloseIso_1"
     }</code></td>
-  <td>This where you can set the first script to be rendered when MathMod starts</td>
+  <td>Set the first script to be rendered when MathMod starts (by default it's the "CloseIso_1" script)</td>
  </tr>
  <tr>
   <td><code>"Localization": {
@@ -785,7 +785,7 @@ Note: Parameters values altered from the GUI won't be available on other MathMod
         "GL_SPECULAR": [50, 50, 50, 100],
         "GL_SHININESS": 110
     }</code></td>
-  <td></td>
+  <td><a href="images/Appearance/opengl.png">image</a></td>
  </tr>
  <tr>
   <td><code>"ThreadsConfig": {
@@ -794,7 +794,7 @@ Note: Parameters values altered from the GUI won't be available on other MathMod
         "MinThreadsNumber": 1,
         "MaxThreadsNumber": 64
     }</code></td>
-  <td></td>
+  <td><a href="images/Appearance/threads.png">image</a></td>
  </tr>
  <tr>
   <td><code>"WindowPosition": {
