@@ -827,7 +827,7 @@ Note: Parameters values altered from the GUI won't be available on other MathMod
         "PredefinedStyle": [ "Default", "Fusion", "Windows","WindowsXp"],
         "UsedStyle": "Fusion"
     }</code></td>
-  <td>By default, MathMod uses the dark mode "Fusion"</td>
+  <td>By default, MathMod uses the dark mode "Fusion". <a href="images/ToolBar/themes.png">image</a></td>
  </tr>
  <tr>
   <td><code>"Themes": {
