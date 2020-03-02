@@ -754,7 +754,7 @@ or functions using the following operators in this order of precedence:
 <ol>
   <a name="General"></a>
   <li><h3>General Configuration</h3></li>
-<p>MathMod uses "mathmodconfig.js" file as the main source for it's parameters settings.<br>
+<p>"mathmodconfig.js" file is the main source for MathMod's parameters settings.<br>
 Note: Parameters values altered from the GUI won't be available on other MathMod sessions and aren't permannent unless saved in "mathmodconfig.js" file.
 
 <p><table border=2>
