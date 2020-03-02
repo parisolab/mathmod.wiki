@@ -765,7 +765,7 @@ Note: Parameters values altered from the GUI won't be available on other MathMod
         "ParMaxGrid": 5000,
         "InitParGrid": 50
     }</code></td>
-  <td><a href="images/Modeldetails/isosurfaces/iso3.png">image</a></td>
+  <td><a href="images/Modeldetails/isosurface/iso3.png">image</a></td>
  </tr>
  <tr>
   <td><code>"StartOptions": {
