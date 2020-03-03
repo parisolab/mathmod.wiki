@@ -37,7 +37,7 @@
 </ol>
 <li><a href="#GUI">MathMod's GUI Reference</a>
 <ol>
-<li><a href="#Configuration">Configuring MathMod</a>
+<li><a href="#Configuration">Configuration file</a>
 <li><a href="#Menu">Menu Items</a>
 <ol>
   <li><a href="#ProjectMenu">The Project Menu</a>
@@ -784,7 +784,7 @@ MathMod uses an integrated configuration file but it can generate a copy for you
         "GL_SPECULAR": [50, 50, 50, 100],
         "GL_SHININESS": 110
     }</code></td>
-  <td><a href="images/Appearance/opengl.png">image</a></td>
+  <td>OpenGL setting for MathMod's 3D viewer window. OpenGL settings can also be modified from the GUI (see attached <a href="images/Appearance/opengl.png">image</a>)</td>
  </tr>
  <tr>
   <td><code>"ThreadsConfig": {
