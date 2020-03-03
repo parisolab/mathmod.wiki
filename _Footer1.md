@@ -56,6 +56,11 @@
 
 <li><a href="#Developer">Developer's Guide to MathMod</a>
 <li><a href="#Installation">Installation</a>
+<li><a href="#Examples">Scripts examples</a>
+ <ol>
+  <li><a href="#Models_Intersection">Models_Intersection</a>
+  <li><a href="#The_Dome_v1">The_Dome_v1</a>
+ </ol>
 </ol>
 </ul>
 
@@ -851,7 +856,6 @@ MathMod uses an integrated configuration file but it can generate a copy for you
  </tr>
 </table>
 
-
 <a name="Menu"></a>
 <h2>Menu Items</h2>
 <ol>
@@ -886,21 +890,8 @@ MathMod uses an integrated configuration file but it can generate a copy for you
 <a name="Installation"></a>
 <h2>Installation</h2>
 
-
-
-Ref: <ol>
-<li><a href="https://en.wikipedia.org/wiki/Procedural_texture#Solid_texturing">Solid_texturing</a></li>
-<li><a href="https://www.povray.org/documentation/view/3.6.1/335/">Povray documentation</a></li>
-<li><a href="https://www.povray.org/documentation/view/3.6.1/448/">Povray Internal functions</a></li>
-<li><a href="http://www.econym.demon.co.uk/isotut/substitute.htm">Isosurfaces tutorial</a></li>
-<li><a href="http://www.f-lohmueller.de/pov_tut/all_shapes/shapes940e.htm">Povray scripts</a></li>
-<li><a href="http://warp.povusers.org/FunctionParser/fparser.html">Warp's FunctionParser</a></li>
-</ol>
-
-
-
 <a name="Examples"></a>
-<h2>Examples</h2>
+<h2>Scripts Examples</h2>
 <ol>
 
 <a name="Models_Intersection"></a>
@@ -970,5 +961,13 @@ Ref: <ol>
 </ol>
 
 
+Ref: <ol>
+<li><a href="https://en.wikipedia.org/wiki/Procedural_texture#Solid_texturing">Solid_texturing</a></li>
+<li><a href="https://www.povray.org/documentation/view/3.6.1/335/">Povray documentation</a></li>
+<li><a href="https://www.povray.org/documentation/view/3.6.1/448/">Povray Internal functions</a></li>
+<li><a href="http://www.econym.demon.co.uk/isotut/substitute.htm">Isosurfaces tutorial</a></li>
+<li><a href="http://www.f-lohmueller.de/pov_tut/all_shapes/shapes940e.htm">Povray scripts</a></li>
+<li><a href="http://warp.povusers.org/FunctionParser/fparser.html">Warp's FunctionParser</a></li>
+</ol>
 </body>
 </html>
