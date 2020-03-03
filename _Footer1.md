@@ -32,7 +32,7 @@
  <li><a href="#Texture_Pigment">Texture and Pigment</a>
  <ol>
  <li><a href="#Texture">Texture object</a>
- <li><a href="#Pigment">Pigment object</a> 
+ <li><a href="#Pigment">Pigment object</a>
  </ol>
 </ol>
 <li><a href="#GUI">MathMod's GUI Reference</a>
@@ -60,7 +60,7 @@
  <ol>
   <li><a href="#Models_Intersection">Models_Intersection</a>
   <li><a href="#The_Dome_v1">The_Dome_v1</a>
-  <li><a href="Pariso_02">Pariso_02</a>
+  <li><a href="#Pariso_02">Pariso_02</a>
  </ol>
 </ol>
 </ul>
@@ -69,21 +69,21 @@
 <a name="Copyright"></a>
 <h2>Copyright</h2>
 
-<pre>Copyright (C) 2020 by Abderrahman Taha                        
+<pre>Copyright (C) 2020 by Abderrahman Taha
 
-This program is free software; you can redistribute it and/or modify  
-it under the terms of the GNU General Public License as published by  
-the Free Software Foundation; either version 2 of the License, or     
-(at your option) any later version.                                   
+This program is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2 of the License, or
+(at your option) any later version.
 
-This program is distributed in the hope that it will be useful,       
-but WITHOUT ANY WARRANTY; without even the implied warranty of        
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the         
-GNU General Public License for more details.                          
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
 
-You should have received a copy of the GNU General Public License     
-along with this program; if not, write to the                         
-Free Software Foundation, Inc.,                                       
+You should have received a copy of the GNU General Public License
+along with this program; if not, write to the
+Free Software Foundation, Inc.,
 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA</pre>
 
 <a name="Download"></a>
@@ -107,7 +107,7 @@ This release contains :
  <li>Added documentation (version 1.0)</li>
  <li>For a complete list of changes made during the course of development, please visit: https://github.com/parisolab/mathmod/milestone/1</li>
 </ol>
-Release Notes date: 02-March-2019 
+Release Notes date: 02-March-2019
 
 
 <a name="Introduction"></a>
@@ -180,7 +180,7 @@ Cellular textures are based on feature points which are scattered over a three-d
 <ol>
 <li>
 <h3>Scripts file format</h3>
-MathMod scripts are in JSON file format. 
+MathMod scripts are in JSON file format.
 A JSON file is a file that stores simple data structures and objects in JavaScript Object Notation (JSON) format, which is a standard data interchange format. It is primarily used for transmitting data between a web application and a server.<br>
 
 JSON objects are written in key/value pairs. Keys must be strings, and values must be a valid JSON data type (string, number, object, array, boolean or null). Keys and values are separated by a colon. Each key/value pair is separated by a comma.<br>
@@ -273,7 +273,7 @@ Example for an object including three components:
 User defined grid values. The number of grid values is related to the number of components.
 Isosurfaces require one grid value for each component (ie: the same grid value for "x", "y" and "z") but parametric surfaces require two (ie one for "u" and one for "v")
 Example for a parametric surface with one component:
-<br><code>"Grid":["100", "150"]</code> 
+<br><code>"Grid":["100", "150"]</code>
 <br> See the "Models_Intersection" script
 </td>
 </tr>
@@ -287,10 +287,10 @@ Sliders are useful for interactive modification of one or more parameter used in
         "Max": ["50","50"],
         "Step": ["1","1"],
         "Position": ["10","16"]
-    }</pre> 
+    }</pre>
 <ul>
-<li><code>"Name"</code> : The parameters names (ie. N, R). 
-<li><code>"Min", "Max"</code> : Minimum and maximum values for N and R. 
+<li><code>"Name"</code> : The parameters names (ie. N, R).
+<li><code>"Min", "Max"</code> : Minimum and maximum values for N and R.
 <li><code>"Step"</code> : Value used to adjust each parameter.
 <li><code>"Position"</code> : Saved values for each parameter (N, R)=(10, 16).
 </ul>
@@ -359,45 +359,13 @@ Each of the various pattern types available is in fact a mathematical function t
 </ol>
 <a name="Script_example"></a>
 <li>
-<h2> Script example:</h2>
-A Pariso Object made out of two Isosurfaces and one parametric surface:</br>
-<pre>
-{
-   "Name": "Pariso_01",
-   "ParIso": [
-      {
-        "Iso3D": {
-             "Description": ["Schwarz-Plan Intersection by Abderrahman Taha 20/02/2020"],
-             "Cnd": ["(x-y-(3/2)*z<0)",""],
-             "Const": ["A=4","B=6"],
-             "Component": ["Schwarz","Plan"],
-             "Grid": ["30","20"],
-             "Fxyz": ["cos(x-4*sin(t*pi))+cos(y)+cos(z)","x-y-(3/2)*z-(1/100)"],
-             "Name": ["Models_Intersection"],
-             "Xmax": ["A+4*sin(t*pi)","B"],
-             "Xmin": ["-A+4*sin(t*pi)","-B"],
-             "Ymax": ["A","B"],
-             "Ymin": ["-A","-B"],
-             "Zmax": ["A","B"],
-             "Zmin": ["-A","-B"]
-         }
-     },
-     {
-       "Param3D": {
-         "Name": ["Sinus"],
-         "Component": ["Sinus"],
-         "Fx": ["u"],
-         "Fy": ["v"],
-         "Fz": ["-sin(pi*((u)^2+(v)^2))/3"],
-         "Umin": ["-1"],
-         "Umax": ["1"],
-         "Vmin": ["-1"],
-         "Vmax": ["1"]
-       }
-     }
-  ]
-}
-</pre>
+<h2> Scripts examples:</h2>
+<ol>
+ <li><a href="#Models_Intersection">Models_Intersection</a>
+ <li><a href="#The_Dome_v1">The_Dome_v1</a>
+ <li><a href="#Pariso_02">Pariso_02</a>
+</ol>
+
 </li>
 </ol>
 
@@ -407,12 +375,12 @@ A Pariso Object made out of two Isosurfaces and one parametric surface:</br>
   <td><code>NoiseP</code></td>
   <td>
 <p>
-  <code>NoiseP(x,y,z,Octaves,Lacunarity,Gain)</code> Perlin noise is a type of gradient noise developed by Ken Perlin in 1983 as a result of his frustration with the "machine-like" look of computer-generated imagery (CGI) at the time. He formally described his findings in a SIGGRAPH paper in 1985 called An image Synthesizer. 
+  <code>NoiseP(x,y,z,Octaves,Lacunarity,Gain)</code> Perlin noise is a type of gradient noise developed by Ken Perlin in 1983 as a result of his frustration with the "machine-like" look of computer-generated imagery (CGI) at the time. He formally described his findings in a SIGGRAPH paper in 1985 called An image Synthesizer.
 <ul>
  <li>
-   <code>Octaves</code> : the number of levels of detail you want you Perlin noise to have. 
+   <code>Octaves</code> : the number of levels of detail you want you Perlin noise to have.
  <li>
-   <code>Lacunarity</code> : number that determines how much detail is added or removed at each octave (adjusts frequency). 
+   <code>Lacunarity</code> : number that determines how much detail is added or removed at each octave (adjusts frequency).
  <li>
    <code>Gain</code> : number that determines how much each octave contributes to the overall shape (adjusts amplitude).
 </ul>
@@ -424,10 +392,10 @@ A Pariso Object made out of two Isosurfaces and one parametric surface:</br>
   <td><code>NoiseW</code></td>
   <td>
 <p>
-  <code>NoiseW(x,y,z,(A),(B),(C))</code> Worley noise is a noise function introduced by Steven Worley in 1996. In computer graphics it is used to create procedural textures, that is textures that are created automatically in arbitrary precision and do not have to be drawn by hand. Worley noise comes close to simulating textures of stone, water, or cell noise. 
+  <code>NoiseW(x,y,z,(A),(B),(C))</code> Worley noise is a noise function introduced by Steven Worley in 1996. In computer graphics it is used to create procedural textures, that is textures that are created automatically in arbitrary precision and do not have to be drawn by hand. Worley noise comes close to simulating textures of stone, water, or cell noise.
 <ul>
  <li>
-   <code>A, B, C</code> : Numbers between 0..2 
+   <code>A, B, C</code> : Numbers between 0..2
 </ul>
  <br> Function used in the "CellNoiseSchwarz" script
 </td>
@@ -437,13 +405,13 @@ A Pariso Object made out of two Isosurfaces and one parametric surface:</br>
   <td><code>f_hex_y</code></td>
   <td>
 <p>
-  <code>f_hex_y(x,y,z, P0)</code>. This is function forms a lattice of infinite boxes stretching along the z-axis. 
- The fatness is controlled by the threshold value. These boxes are rotated 60 degrees around centers, which are 
- 0.8660254 or cos(30) away from each other. This function is also useful as pigment function. 
+  <code>f_hex_y(x,y,z, P0)</code>. This is function forms a lattice of infinite boxes stretching along the z-axis.
+ The fatness is controlled by the threshold value. These boxes are rotated 60 degrees around centers, which are
+ 0.8660254 or cos(30) away from each other. This function is also useful as pigment function.
 <ul>
- 
+
  <li>
-   <code>P0</code> : No effect (but the syntax requires at least one parameter) 
+   <code>P0</code> : No effect (but the syntax requires at least one parameter)
 </ul>
 <br>
    Function used in "Wall_Pattern_..." scripts (5 scripts in total)
@@ -453,25 +421,25 @@ A Pariso Object made out of two Isosurfaces and one parametric surface:</br>
 
  <tr>
   <td><code>fmesh</code></td>
-  <td> 
+  <td>
 
 <p>
-  <code>f_mesh1(x,y,z, P0, P1, P2, P3, P4)</code> The overall thickness of the threads is controlled by the 
- isosurface threshold, not by a parameter. If you render a mesh1 with zero threshold, the threads have zero thickness 
- and are therefore invisible. Parameters P2 and P4 control the shape of the thread relative to this threshold 
- parameter. 
+  <code>f_mesh1(x,y,z, P0, P1, P2, P3, P4)</code> The overall thickness of the threads is controlled by the
+ isosurface threshold, not by a parameter. If you render a mesh1 with zero threshold, the threads have zero thickness
+ and are therefore invisible. Parameters P2 and P4 control the shape of the thread relative to this threshold
+ parameter.
 <ul>
- 
+
  <li>
-   <code>P0</code> : Distance between neighboring threads in the x direction 
+   <code>P0</code> : Distance between neighboring threads in the x direction
  <li>
-   <code>P1</code> : Distance between neighboring threads in the z direction 
+   <code>P1</code> : Distance between neighboring threads in the z direction
  <li>
-   <code>P2</code> : Relative thickness in the x and z directions 
+   <code>P2</code> : Relative thickness in the x and z directions
  <li>
-   <code>P3</code> : Amplitude of the weaving effect. Set to zero for a flat grid 
+   <code>P3</code> : Amplitude of the weaving effect. Set to zero for a flat grid
  <li>
-   <code>P4</code> : Relative thickness in the y direction 
+   <code>P4</code> : Relative thickness in the y direction
 </ul>
  <br> Function used in the "Straw Basket_02" script
 </td>
@@ -481,23 +449,23 @@ A Pariso Object made out of two Isosurfaces and one parametric surface:</br>
    <td>
 
 <p>
-  <code>f_helix1(x,y,z, P0, P1, P2, P3, P4, P5, P6)</code> 
+  <code>f_helix1(x,y,z, P0, P1, P2, P3, P4, P5, P6)</code>
 <ul>
- 
+
  <li>
-   <code>P0</code> : Number of helixes - e.g. 2 for a double helix 
+   <code>P0</code> : Number of helixes - e.g. 2 for a double helix
  <li>
-   <code>P1</code> : Period - is related to the number of turns per unit length 
+   <code>P1</code> : Period - is related to the number of turns per unit length
  <li>
-   <code>P2</code> : Minor radius (major radius &gt; minor radius) 
+   <code>P2</code> : Minor radius (major radius &gt; minor radius)
  <li>
-   <code>P3</code> : Major radius 
+   <code>P3</code> : Major radius
  <li>
-   <code>P4</code> : Shape parameter. If this is greater than 1 then the tube becomes fatter in the y direction 
+   <code>P4</code> : Shape parameter. If this is greater than 1 then the tube becomes fatter in the y direction
  <li>
    <code>P5</code> : cross section type, (0.0 to 1.0 = square ... rounded to circle, over 2.0 to 3.0 = rounded to diamond and concave diamond)
  <li>
-   <code>P6</code> : Cross section rotation angle (degrees) 
+   <code>P6</code> : Cross section rotation angle (degrees)
 </ul>
 Function use in "fhelix" and "Tori of helices" scripts
    </td>
@@ -507,22 +475,22 @@ Function use in "fhelix" and "Tori of helices" scripts
    <td><code>fhelix2</code></td>
    <td>
 <p>
-  <code>f_helix2(x,y,z, P0, P1, P2, P3, P4, P5, P6)</code>. Needs a negated function 
+  <code>f_helix2(x,y,z, P0, P1, P2, P3, P4, P5, P6)</code>. Needs a negated function
 <ul>
  <li>
-   <code>P0</code> : Not used 
+   <code>P0</code> : Not used
  <li>
-   <code>P1</code> : Period - is related to the number of turns per unit length 
+   <code>P1</code> : Period - is related to the number of turns per unit length
  <li>
-   <code>P2</code> : Minor radius (minor radius &gt; major radius) 
+   <code>P2</code> : Minor radius (minor radius &gt; major radius)
  <li>
-   <code>P3</code> : Major radius 
+   <code>P3</code> : Major radius
  <li>
-   <code>P4</code> : Not used 
+   <code>P4</code> : Not used
  <li>
    <code>P5</code> : cross section type, (0.0 to 1.0 = square ... rounded to circle, over 2.0 to 3.0 = rounded to diamond and concave diamond)
  <li>
-   <code>P6</code> : Cross section rotation angle (degrees) 
+   <code>P6</code> : Cross section rotation angle (degrees)
 </ul>
 
 </td>
@@ -756,7 +724,7 @@ MathMod uses an integrated configuration file but it can generate a copy for you
 <li>Create a new folder (exemple: "myfolder")</li>
 <li>Open a command line terminal and execute : <code>mathmod  MyfolderPath/myfolder</code> (replace "MyfolderPath" by the complete path to "myfolder")</li>
 <li>MathMod will generate three files in "myfolder": "mathmodconfig.js", "mathmodcollection.js" and "advancedmodels.js"</li>
-<li>Close MathMod and add your modifications to "mathmodconfig.js". The next time you execute 
+<li>Close MathMod and add your modifications to "mathmodconfig.js". The next time you execute
 <code>mathmod  MyfolderPath/myfolder</code> , MathMod will use "mathmodcollection.js" in myfolder as it's configuration file and "mathmodcollection.js" as it's integrated scripts collection.</li><br>
 </ol>
 <p><table border=2>
@@ -923,16 +891,16 @@ MathMod uses an integrated configuration file but it can generate a copy for you
         "Component": ["The_Dome_01"],
         "Const": ["c=1/1000","Th=6/10","N=10","R=16"],
         "Funct": [
-	"Scherk=sinh(x)*sinh(y)-4*sin(z)",
-	"Scherk2=Scherk(N*atan2(x,sqrt(y*y+z*z)),(sqrt(x*x+y*y+z*z)-R),N*atan2(z,y),t)",
-	"IsoExterior=Scherk2(x,y,z,t)",
-	"DFx=((IsoExterior(x+c,y,z,t)-IsoExterior(x,y,z,t))/c)",
-	"DFy=((IsoExterior(x,y+c,z,t)-IsoExterior(x,y,z,t))/c)",
-	"DFz=((IsoExterior(x,y,z+c,t)-IsoExterior(x,y,z,t))/c)",
-	"Rapp=x/sqrt(x*x+y*y+z*z)",
-	"Iso3=(IsoExterior(x- Th*Rapp(DFx(x,y,z,t),DFy(x,y,z,t),DFz(x,y,z,t),t),y-Th*Rapp(DFy(x,y,z,t),DFx(x,y,z,t),DFz(x,y,z,t),t),z-Th*Rapp(DFz(x,y,z,t),DFx(x,y,z,t),DFy(x,y,z,t),t), t))",
-	"Iso2=(IsoExterior(x+ Th*Rapp(DFx(x,y,z,t),DFy(x,y,z,t),DFz(x,y,z,t),t),y+Th*Rapp(DFy(x,y,z,t),DFx(x,y,z,t),DFz(x,y,z,t),t),z+Th*Rapp(DFz(x,y,z,t),DFx(x,y,z,t),DFy(x,y,z,t),t), t))",
-	"TickIsoExterior=(Iso2(x,y,z,t)*Iso3(x,y,z,t))"
+        "Scherk=sinh(x)*sinh(y)-4*sin(z)",
+        "Scherk2=Scherk(N*atan2(x,sqrt(y*y+z*z)),(sqrt(x*x+y*y+z*z)-R),N*atan2(z,y),t)",
+        "IsoExterior=Scherk2(x,y,z,t)",
+        "DFx=((IsoExterior(x+c,y,z,t)-IsoExterior(x,y,z,t))/c)",
+        "DFy=((IsoExterior(x,y+c,z,t)-IsoExterior(x,y,z,t))/c)",
+        "DFz=((IsoExterior(x,y,z+c,t)-IsoExterior(x,y,z,t))/c)",
+        "Rapp=x/sqrt(x*x+y*y+z*z)",
+        "Iso3=(IsoExterior(x- Th*Rapp(DFx(x,y,z,t),DFy(x,y,z,t),DFz(x,y,z,t),t),y-Th*Rapp(DFy(x,y,z,t),DFx(x,y,z,t),DFz(x,y,z,t),t),z-Th*Rapp(DFz(x,y,z,t),DFx(x,y,z,t),DFy(x,y,z,t),t), t))",
+        "Iso2=(IsoExterior(x+ Th*Rapp(DFx(x,y,z,t),DFy(x,y,z,t),DFz(x,y,z,t),t),y+Th*Rapp(DFy(x,y,z,t),DFx(x,y,z,t),DFz(x,y,z,t),t),z+Th*Rapp(DFz(x,y,z,t),DFx(x,y,z,t),DFy(x,y,z,t),t), t))",
+        "TickIsoExterior=(Iso2(x,y,z,t)*Iso3(x,y,z,t))"
         ],
         "Fxyz": ["if((sqrt(x*x+y*y+z*z)-24)<(0),TickIsoExterior(z,y,x,t),(1))"],
         "Xmax": ["27"],
@@ -1006,7 +974,7 @@ MathMod uses an integrated configuration file but it can generate a copy for you
 </ol>
 
 
-References: 
+References:
 <ol>
 <li><a href="https://en.wikipedia.org/wiki/Procedural_texture#Solid_texturing">Solid_texturing</a></li>
 <li><a href="https://www.povray.org/documentation/view/3.6.1/335/">Povray documentation</a></li>
