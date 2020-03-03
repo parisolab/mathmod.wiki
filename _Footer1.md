@@ -966,8 +966,8 @@ Ref: <ol>
     }
 }
 </pre>
-<a href="images/examples/The_Dome_v1.png">See attached image</a>
-
+<a href="images/Examples/The_Dome_v1.png">See attached image</a>
+</ol>
 
 
 </body>
