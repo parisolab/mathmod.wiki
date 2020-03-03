@@ -105,7 +105,7 @@ This release contains :
  <li>More efficient use of the system resources (memory & cpu).</li>
  <li>Added 10 new scripts: "NKlein_wire_02", "Triaxial weave", "Icosahedral_crystal", "CSG", "Moebius_Strip", "Wonder_Tree", "Happy_New_Year", "Trefoil_knot", "patriceJ",  "Clebsch_01".</li>
  <li>Added documentation (version 1.0)</li>
- <li>For a complete list of changes made during the course of development, please visit: https://github.com/parisolab/mathmod/milestone/1</li>
+ <li>For a complete list of changes made during the course of development, please visit: <a href="https://github.com/parisolab/mathmod/milestone/1">https://github.com/parisolab/mathmod/milestone/1</a></li>
 </ol>
 Release Notes date: 02-March-2019
 
@@ -496,9 +496,36 @@ Function use in "fhelix" and "Tori of helices" scripts
 </td>
  </tr>
 
+
  <tr>
-  <td><code>p_skeletal_int</code></td>
-  <td>p_skeletal_int</td>
+  <td><code>cmpId</code></td>
+  <td>Return the compound ID. Available only inside the "Texture" object. Example:
+<pre>"Texture": {
+        "Colors": [
+            "R=if(cmpId = (130), (6/10), (7/10))",
+            "G=if((cmpId = 130), (1/10), (5/10))",
+            "B=if((cmpId = 130), (3/10), (0))",
+            "T=if((cmpId = 130), (7/10), (1))"
+        ],
+        "Name": "Gold",
+        "Noise": ""
+    }</pre>
+Used in the "BlackHole" script.
+</td>
+ </tr>
+
+ <tr>
+  <td><code>CmpId(0)</code></td>
+  <td>Return the compound ID. Available only inside the "Funct" objects array. Example:
+ <pre>
+ "Funct": [
+            "Yx=(k1+k0*cos(u))*cos(v)*CmpId(0)",
+            "Yy=(k1+k0*cos(u))*sin(v)",
+            "Yz=k0*sin(u)",
+            ...
+          ]
+ </pre>
+Used in the "Chained_Sinusoid" script. </td>
  </tr>
 
 </table>
