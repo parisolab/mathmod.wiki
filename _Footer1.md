@@ -756,7 +756,14 @@ or functions using the following operators in this order of precedence:
   <li><h3>General Configuration</h3></li>
 <p>"mathmodconfig.js" file is the main source for MathMod's parameters settings.<br>
 Note: Parameters values altered from the GUI won't be available on other MathMod sessions and aren't permannent unless saved in "mathmodconfig.js" file.
-
+MathMod uses an internal configuration file but you can but it can generate a copy for you. Here is how:
+<ol>
+<li>Create a new folder (exemple: "myfolder")</li>
+<li>Open a command line terminal and execute : mathmod  MyfolderPath/myfolder (replace "MyfolderPath" by the complete path to "myfolder")</li>
+<li>MathMod will generate three files in "myfolder": "mathmodconfig.js", "mathmodcollection.js" and "advancedmodels.js"</li>
+<li>Close MathMod and add your modifications to "mathmodconfig.js". The next time you execute 
+<code>mathmod  MyfolderPath/myfolder</code> , MathMod will use "mathmodcollection.js" in myfolder as it's configuration file and "mathmodcollection.js" as it's integrated scripts collection.</li>
+</ol>
 <p><table border=2>
  <tr>
   <td><code>"Parameters": {
