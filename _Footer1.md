@@ -46,8 +46,9 @@
 <ol>
 <li><a href="#Morph">Morph effect</a>
 <li><a href="#Rotation">Rotation</a>
-<li><a href="#movie">Making animated GIF</a>
+<li><a href="#movie">Making animated GIF or videos</a>
 </ol>
+
 <li><a href="#GUI">MathMod's GUI Reference</a>
 <ol>
 <li><a href="#Configuration">Configuration file</a>
@@ -756,6 +757,17 @@ or functions using the following operators in this order of precedence:
     and 2.9, 2.5 and 2.1 are rounded to 2.0.</td>
 </tr>
 </table>
+
+<a name="AnimMorph"></a>
+<h1>Animation and Morph effect</h1>
+<ol>
+<a name="Morph"></a>
+<li><h2>Morph effect</h2>
+<a name="Rotation"></a>
+<li><h2>Rotation</h2>
+<a name="movie"></a>
+<li><h2>Making animated GIF or videos</h2>
+</ol>
 
 <a name="GUI"></a>
 <h1> MathMod's GUI Reference</h1>
