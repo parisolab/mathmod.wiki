@@ -759,10 +759,13 @@ or functions using the following operators in this order of precedence:
 </table>
 
 <a name="AnimMorph"></a>
-<h1>Animation and Morph effect</h1>
+<h1>Animations and Morph transitions</h1>
 <ol>
 <a name="Morph"></a>
 <li><h2>Morph effect</h2>
+<p>MathMod is home to many interesting animations and transitions. 
+The morph effect take place with the use of the "t" parameter and the morph effect activation (and deactivation) with "CtRl+p". 
+The Morph transition lets you create a seamless object animation from one "t" time parametr value to another.
 <a name="Rotation"></a>
 <li><h2>Rotation</h2>
 <a name="movie"></a>
