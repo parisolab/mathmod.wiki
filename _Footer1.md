@@ -68,7 +68,7 @@
   <li><a href="#Appearance">The "Appearance" page</a>
   <li><a href="#Sliders">The "Sliders" page</a>
 </ol>
-</ol>
+
 <li><a href="#Developer">Developer's Guide to MathMod</a>
 <li><a href="#Installation">Installation</a>
 <li><a href="#Examples">Scripts examples</a>
@@ -77,12 +77,20 @@
   <li><a href="#The_Dome_v1">The_Dome_v1</a>
   <li><a href="#Pariso_02">Pariso_02</a>
  </ol>
-
+</ol>
 </ul>
 
 <a name="About"></a>
 <h2>About MathMod</h2>
 <ol>
+<a name="Introduction"></a>
+<li>
+<h3>Introduction</h3>
+MathMod is a portable interactive plotting and graphing program for Windows, Linux, MacOSX and many other platforms.<br>
+MathMod allows to plot 3D mathematical surfaces, described by implicit or parametric equations, and offers a very large database of model samples that can be generated with it. It's Free and Open Source under the terms of the GPL licence version 2 or later.<br>
+Apart from visualizing the actual shape, you are also free to edit the scripts and equations in order to understand how each parameter influences and reshapes the model.<br>
+Moreover, it allows to export it's mathematical models to OBJ format and generate animations that showcase how the model morphs as it is given new parameters to work with.<br>
+</li>
 <a name="Copyright"></a>
 <li><h3>Copyright</h3>
 
@@ -112,6 +120,7 @@ Primary download sites on SourceForge and GitHub:<br>
  <li><a href=https://github.com/parisolab/mathmod/releases>GitHub</a></li>
  <li><a href=https://sourceforge.net/projects/mathmod/>SourceForge</a></li>
 </ol>
+Video to show <a href="https://youtu.be/u1ZfI4DRQnc">MathMod-10.0 ability to animate a combination of parametric and iso surfaces</a>
 </li>
 <a name="Release"></a>
 <li>
@@ -128,16 +137,7 @@ This release contains :
 </ol>
 Release Notes date: 02-March-2019
 </li>
-<a name="Introduction"></a>
 
-<li>
-<h3>Introduction</h3>
-
-MathMod is a portable interactive plotting and graphing program for Windows, Linux, MacOSX and many other platforms.<br>
-MathMod allows to plot 3D mathematical surfaces, described by implicit or parametric equations, and offers a very large database of model samples that can be generated with it. It's Free and Open Source under the terms of the GPL licence version 2 or later.<br>
-Apart from visualizing the actual shape, you are also free to edit the scripts and equations in order to understand how each parameter influences and reshapes the model.<br>
-Moreover, it allows to export it's mathematical models to OBJ format and generate animations that showcase how the model morphs as it is given new parameters to work with.<br>
-</li>
 <a name="Assistance"></a>
 <li>
 <h2>Seeking-assistance</h2>
@@ -159,7 +159,7 @@ Moreover, it allows to export it's mathematical models to OBJ format and generat
 
 
 <a name="IntroductionPariso"></a>
-<h2>Introduction to Parametric/Implicit Equations</h2>
+<h2>Introduction to parametric and implicit Equations</h2>
 <a name="Parametric_equation"></a>
 <ol>
 <li><h3>Parametric equation</h3>
@@ -772,8 +772,8 @@ or functions using the following operators in this order of precedence:
 <ol>
 <a name="Morph"></a>
 <li><h2>Morph effect</h2>
-<p>MathMod is home to many interesting animations and transitions. 
-The morph effect take place with the use of the "t" parameter and the morph effect activation (and deactivation) with "CtRl+p". 
+<p>MathMod is home to many interesting animations and transitions.
+The morph effect take place with the use of the "t" parameter and the morph effect activation (and deactivation) with "CtRl+p".
 The Morph transition lets you create a seamless object animation from one "t" time parametr value to another.
 Example: <pre>
 {
@@ -797,7 +797,7 @@ The rotation animation activation (and deactivation) take place with "CtRl+a". A
 <a name="movie"></a>
 <li><h2>Making animated GIF or videos</h2>
 This <a href="https://youtu.be/5u5PDk2qa6I">video explain how to create animated GIF</a> with MathMod and Gimp.<br>
-See also some animated GIF made with MathMod on <a href="https://www.reddit.com/user/parisolab/posts/">Reddit</a> and 
+See also some animated GIF made with MathMod on <a href="https://www.reddit.com/user/parisolab/posts/">Reddit</a> and
 <a href="https://gfycat.com/@parisolab">gfycat</a>
 </ol>
 
