@@ -111,7 +111,7 @@ Free Software Foundation, Inc.,
 <a name="Download"></a>
 <li>
 <h3>Download</h3>
-<b>Current MathMod version is 10.0</b>
+<b>Current MathMod version is 10.0</b><br>
 Primary download sites on SourceForge and GitHub:<br>
 <ol>
  <li><a href=https://github.com/parisolab/mathmod/releases>GitHub</a></li>
