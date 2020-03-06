@@ -68,7 +68,7 @@
   <li><a href="#Appearance">The "Appearance" page</a>
   <li><a href="#Sliders">The "Sliders" page</a>
 </ol>
-
+</ol>
 <li><a href="#Developer">Developer's Guide to MathMod</a>
 <li><a href="#Installation">Installation</a>
 <li><a href="#Examples">Scripts examples</a>
@@ -77,7 +77,7 @@
   <li><a href="#The_Dome_v1">The_Dome_v1</a>
   <li><a href="#Pariso_02">Pariso_02</a>
  </ol>
-</ol>
+
 </ul>
 
 <a name="About"></a>
