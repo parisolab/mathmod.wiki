@@ -152,18 +152,19 @@ Release Notes date: 02-March-2019
  <h2>videos Tutorials</h2>
  There are <a href="https://www.youtube.com/playlist?list=PLpGUO13v3lbcm28gvuIEbwDPN6Te7MHmo">15 videos tutorials on Youtube</a>
 <ol>
-<li><a href="https://youtu.be/u3GIPxbEOzk">Tutorial 15: How to compile MathMod from source</a>
-<li><a href="https://youtu.be/Zb1DPjvUsAk">Tutorial 14: How to save temporary new scripts without editing MathMod's collection file</a>
-<li><a href="https://youtu.be/hpdhbWJApCk">Tutorial 13: How to create animated GIF images with MathMod and Gimp</a>
-<li><a href="https://youtu.be/9OzciHp6d_E">Tutorial 12 : How to use MathMod texture and pigmentation provided collections</a>
-<li><a href="https://youtu.be/zZ1mOIdRbYU">Tutorial 11 : How to edit a script with more than one component</a>
-<li><a href="https://youtu.be/-j-hbuXrQ1w">Tutorial 09: Steps to build the "Gyroid Ball" script animation</a>
-<li><a href="https://youtu.be/t-L3wDU9P74">Tutorial 08 : Video to show how to run the Gyroid Ball script animation</a>
-<li><a href="https://youtu.be/cbbAl2E1Je8">Tutorial 06: How to modify colors and textures</a>
-<li><a href="https://youtu.be/VQMGqM1cVfg">Tutorial 05: How to select/Deselect part of the surface by using the CND equation</a>
-<li><a href="https://youtu.be/KIxT1kMNjYc">Tutorial 04 : How to configure MathMod's Look & Feel</a>
-<li><a href="https://youtu.be/uPYA8iL2cI0">Tutorial 02: How to create/update a collection file for MathMod</a>
-<li><a href="https://youtu.be/L9mg9SXlLTY">Tutorial 01: How to load a collection file in MathMod</a>
+<li><a href="https://youtu.be/u3GIPxbEOzk">Tutorial 15: How to compile MathMod from source</a></li>
+<li><a href="https://youtu.be/Zb1DPjvUsAk">Tutorial 14: How to save temporary new scripts without editing MathMod's collection file</a></li>
+<li><a href="https://youtu.be/hpdhbWJApCk">Tutorial 13: How to create animated GIF images with MathMod and Gimp</a></li>
+<li><a href="https://youtu.be/9OzciHp6d_E">Tutorial 12 : How to use MathMod texture and pigmentation provided collections</a></li>
+<li><a href="https://youtu.be/zZ1mOIdRbYU">Tutorial 11 : How to edit a script with more than one component</a></li>
+<li><a href="https://youtu.be/-j-hbuXrQ1w">Tutorial 09: Steps to build the "Gyroid Ball" script animation</a></li>
+<li><a href="https://youtu.be/t-L3wDU9P74">Tutorial 08 : Video to show how to run the Gyroid Ball script animation</a></li>
+<li><a href="https://youtu.be/cbbAl2E1Je8">Tutorial 06: How to modify colors and textures</a></li>
+<li><a href="https://youtu.be/VQMGqM1cVfg">Tutorial 05: How to select/Deselect part of the surface by using the CND equation</a></li>
+<li><a href="https://youtu.be/KIxT1kMNjYc">Tutorial 04 : How to configure MathMod's Look & Feel</a></li>
+<li><a href="https://youtu.be/uPYA8iL2cI0">Tutorial 02: How to create/update a collection file for MathMod</a></li>
+<li><a href="https://youtu.be/L9mg9SXlLTY">Tutorial 01: How to load a collection file in MathMod</a></li>
+</ol>
  </li>
 </ol>
 
