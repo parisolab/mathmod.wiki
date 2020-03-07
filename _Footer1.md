@@ -146,7 +146,6 @@ Release Notes date: 02-March-2019
 <p align="center"><span style=" font-size:10pt;">Twitter :</span><a href="https://twitter.com/parisolab"><span style=" text-decoration: underline; color:#0000ff;">https://twitter.com/parisolab</span></a></p>
 </li>
 
-
  <a name="Tutorials"></a>
  <li>
  <h2>videos Tutorials</h2>
@@ -1084,7 +1083,6 @@ MathMod uses an integrated configuration file but it can generate a copy for you
 </pre>
 <a href="images/Examples/Pariso_02.png">See attached image</a>
 </ol>
-
 
 References:
 <ol>
