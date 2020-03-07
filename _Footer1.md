@@ -151,6 +151,18 @@ Release Notes date: 02-March-2019
  <li>
  <h2>videos Tutorials</h2>
  There are <a href="https://www.youtube.com/playlist?list=PLpGUO13v3lbcm28gvuIEbwDPN6Te7MHmo">15 videos tutorials on Youtube</a>
+<ol>
+<li><a href=""></a>Tutorial 15: How to compile MathMod from source
+<li><a href=""></a>
+<li><a href=""></a>
+<li><a href=""></a>
+<li><a href=""></a>
+<li><a href=""></a>
+<li><a href=""></a>
+<li><a href=""></a>
+<li><a href=""></a>
+<li><a href=""></a>
+<li><a href=""></a>
  </li>
 </ol>
 
