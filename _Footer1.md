@@ -73,6 +73,7 @@
 <li><a href="#Examples">Scripts examples</a>
  <ol>
   <li><a href="#Models_Intersection">Models_Intersection</a>
+  <li><a href="#CellNoiseSchwarz">CellNoiseSchwarz</a>
   <li><a href="#The_Dome_v1">The_Dome_v1</a>
   <li><a href="#Pariso_02">Pariso_02</a>
  </ol>
@@ -403,6 +404,7 @@ Each of the various pattern types available is in fact a mathematical function t
 <h2> Scripts examples:</h2>
 <ol>
  <li><a href="#Models_Intersection">Models_Intersection</a>
+ <li><a href="#CellNoiseSchwarz">CellNoiseSchwarz</a>
  <li><a href="#The_Dome_v1">The_Dome_v1</a>
  <li><a href="#Pariso_02">Pariso_02</a>
 </ol>
@@ -992,6 +994,32 @@ See also some animated GIF made with MathMod on <a href="https://www.reddit.com/
 }
 </pre>
 <a href="images/examples/Models_Intersection.png">See attached image</a>
+
+
+<a name="CellNoiseSchwarz"></a>
+<li><pre>
+    {
+        "Iso3D": {
+            "Description": ["CellNoiseSchwarz by Abderrahman Taha 08/03/2020"],
+            "Name": ["CellNoiseSchwarz"],
+            "Component": ["Schwarz"],
+            "Fxyz": ["cos(x)+cos(y)+cos(z)-NoiseW(x,y,z,(1),(2),(0))"],
+            "Xmax": ["4"],
+            "Xmin": ["-4"],
+            "Ymax": ["4"],
+            "Ymin": ["-4"],
+            "Zmax": ["4"],
+            "Zmin": ["-4"
+            ]
+        },
+        "Texture": {
+            "Colors": ["R=cos(x)*sin(z)+3/10","G=sin(x)*cos(y)+3/10","B=sin(y)*cos(z)+3/10","T=1"],
+            "Name": "Lines3",
+            "Noise": "NoiseW(x,y,z,(1),(2),(0))"
+        }
+    }
+</pre>
+<a href="images/Examples/CellNoiseSchwarz.png">See attached image</a>
 
 <a name="The_Dome_v1"></a>
 <li><pre>
