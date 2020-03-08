@@ -304,7 +304,7 @@ User defined Constantes. Example:
 An implicit equation (according to x,y and z) to characterize a region in 3D space. The number of equations must be the same as the number of components.
 Example for an object including three components:
 <br><code>"Cnd":["x>0", "", "y<0"]</code>
-<br> See the<a href="#Models_Intersection">"Models_Intersection"</a> script
+<br> See the <a href="#Models_Intersection">"Models_Intersection"</a> script
 </td>
 </tr>
 
@@ -315,7 +315,7 @@ User defined grid values. The number of grid values is related to the number of 
 Isosurfaces require one grid value for each component (ie: the same grid value for "x", "y" and "z") but parametric surfaces require two (ie one for "u" and one for "v")
 Example for a parametric surface with one component:
 <br><code>"Grid":["100", "150"]</code>
-<br> See the "Models_Intersection" script
+<br> See the <a href="#Models_Intersection">"Models_Intersection"</a> script
 </td>
 </tr>
 <tr>
