@@ -335,7 +335,7 @@ Sliders are useful for interactive modification of one or more parameter used in
 <li><code>"Step"</code> : Value used to adjust each parameter.
 <li><code>"Position"</code> : Saved values for each parameter (N, R)=(10, 16).
 </ul>
-<br> Function used in the "The_Dome_v1" script
+<br> Function used in the <a href="#The_Dome_v1">The_Dome_v1</a> script
 </td>
 </tr>
 <tr>
