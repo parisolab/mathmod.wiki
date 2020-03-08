@@ -248,7 +248,7 @@ For all objects types:
 
 <tr>
 <td><code>"Component"</code></td>
-<td>A mathematical object can a composition of more than one mathematical equation.
+<td>A mathematical object can be a composition of more than one mathematical equation.
  To help identify each component in a set of mathematically defined surfaces,  you must give each component a name (not necessarily unique though).</td>
 </tr>
 </table>
@@ -304,7 +304,7 @@ User defined Constantes. Example:
 An implicit equation (according to x,y and z) to characterize a region in 3D space. The number of equations must be the same as the number of components.
 Example for an object including three components:
 <br><code>"Cnd":["x>0", "", "y<0"]</code>
-<br> See the "Models_Intersection" script
+<br> See the<a href="#Models_Intersection">"Models_Intersection"</a> script
 </td>
 </tr>
 
