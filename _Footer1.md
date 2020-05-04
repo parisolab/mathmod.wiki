@@ -574,7 +574,7 @@ Used in the "Chained_Sinusoid" script. </td>
 
  <tr>
   <td><code>ThreadId</code></td>
-  <td>Return the Thread ID. Available only inside the "Funct" objects array. Example:
+  <td>Return the Thread ID. Example:
  <pre>
  "Fxyz": [
             " if(ThreadId=0, cos(x) + cos(y) + cos(z), 0)"
