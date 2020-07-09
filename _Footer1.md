@@ -3,7 +3,6 @@
 <body>
 <center><font size="20">MathMod: An Interactive Plotting Program</font><br>
 <img src="https://a.fsdn.com/con/app/proj/mathmod/screenshots/Screen%20Shot%202019-04-24%20at%205.20.26%20AM.png/max/max/1"    width="50%" height="50%" ></center>
-
 <h2>Table of contents:</h2>
 <ul>
 <li><a href="#About">About MathMod</a>
@@ -40,6 +39,7 @@
  <li><a href="#ScriptsExamples">Scripts Examples</a>
  </ol>
  <li><a href="#InternalFunctions">Internal Functions</a>
+ <li><a href="#UserDefinedVariables">User defined variables</a>
  <li><a href="#SupportedOperatorsFunctions">Supported operators and mathematical functions</a>
 </ol>
 
@@ -76,6 +76,7 @@
   <li><a href="#CellNoiseSchwarz">CellNoiseSchwarz</a>
   <li><a href="#The_Dome_v1">The_Dome_v1</a>
   <li><a href="#Pariso_02">Pariso_02</a>
+  <li><a href="#Arena_02">Arena_02</a>
  </ol>
 </ul>
 
@@ -346,6 +347,15 @@ You can give it another name (ie: "Infos" , ...) or delete it from the script (r
 <br><code>"Description": ["Blobby Torus by Abderrahman Taha 07/10/2019"]</code>
 </td>
 </tr>
+
+<tr>
+<td><code>"Vect"</code></td>
+<td>
+(experimental) Define a set of variables (type double). For example, to create 10 variables, use:
+<br><code>"Vect":["10"]</code>
+</td>
+</tr>
+
 </table>
 </li>
 <em>Any added new key will be simply ignored by MathMod unless it violates some syntax format rules for Objects in JSON</em>
@@ -413,7 +423,7 @@ Each of the various pattern types available is in fact a mathematical function t
 </ol>
 
 <a name="InternalFunctions"></a>
-<h1>Internal functions </h1>
+<h2>Internal functions </h2>
 <p><table border=2>
  <tr>
   <td><code>NoiseP</code></td>
@@ -572,17 +582,74 @@ Used in the "BlackHole" script.
 Used in the "Chained_Sinusoid" script. </td>
  </tr>
 
- <tr>
-  <td><code>ThreadId</code></td>
-  <td>Return the Thread ID. Example:
- <pre>
- "Fxyz": [
-            " if(ThreadId=0, cos(x) + cos(y) + cos(z), 0)"
-        ],
- </pre>
- </tr>
+<tr>
+ <td><code>ThreadId</code></td>
+ <td>Return the Thread ID. Example: To draw the isosurface portion calculated by the thread number 1
+<pre>
+"Fxyz": [" if(ThreadId=1, cos(x) + cos(y) + cos(z), 0)"],
+</pre>
+</tr>
+
+<tr>
+<td><code>"Vect"</code></td>
+<td>
+(Experimental) Define a set of variables (type double).Example:
+<br><pre>
+"Vect": ["1"],
+"Fxyz": ["Schwarz=if(ThreadId=1, cos(x)+cos(y)+cos(z), -1)"],
+</pre>
+</td>
+</tr>
+
+<tr>
+ <td><code>csd(N)</code></td>
+ <td>(Experimental) Return the value of the variable at the index N. Example (<a href="#Arena_02">See full script</a>) :
+<pre>
+"Vect": ["1"],
+"Fxyz": ["Schwarz=if( psh(N,cos(x)+cos(y)+cos(z)), csd(N), 0)"],
+</pre>
+</tr>
+
+<tr>
+ <td><code>psh(N, val)</code></td>
+ <td>(Experimental) Save the value of val to the variable at index N. Example (<a href="#Arena_02">See full script</a>) :
+<pre>
+"Schwarz=if( psh(N, cos(x)+cos(y)+cos(z)) , csd(N), 0)"
+</pre>
+</tr>
+</table>
 
 
+<a name="UserDefinedVariables"></a>
+<h2>User Defined Variables </h2>
+<p><table border=2>
+<tr>
+<td><code>"Vect"</code></td>
+<td>
+(Experimental) Define a set of variables (type double).Example:
+<br><pre>
+"Vect": ["1"],
+"Fxyz": ["Schwarz=if(ThreadId=1, cos(x)+cos(y)+cos(z), -1)"],
+</pre>
+</td>
+</tr>
+
+<tr>
+ <td><code>csd(N)</code></td>
+ <td>(Experimental) Return the value of the variable at the index N. Example (<a href="#Arena_02">See full script</a>) :
+<pre>
+"Vect": ["1"],
+"Fxyz": ["Schwarz=if( psh(N,cos(x)+cos(y)+cos(z)), csd(N), 0)"],
+</pre>
+</tr>
+
+<tr>
+ <td><code>psh(N, val)</code></td>
+ <td>(Experimental) Save the value of val to the variable at index N. Example (<a href="#Arena_02">See full script</a>) :
+<pre>
+"Schwarz=if( psh(N, cos(x)+cos(y)+cos(z)) , csd(N), 0)"
+</pre>
+</tr>
 </table>
 
 <a name="SupportedOperatorsFunctions"></a>
@@ -699,9 +766,6 @@ or functions using the following operators in this order of precedence:
   <td><code>cot(A)</code></td>
   <td>Cotangent of A. Equivalent to <code>1/tan(A)</code>.</td>
 </tr><tr>
-  <td><code>csc(A)</code></td>
-  <td>Cosecant of A. Equivalent to <code>1/sin(A)</code>.</td>
-</tr><tr>
   <td><code>eval(...)</code></td>
   <td>This a recursive call to the function to be evaluated. The
       number of parameters must be the same as the number of parameters
@@ -757,10 +821,6 @@ or functions using the following operators in this order of precedence:
   <td><code>polar(A,B)</code></td>
   <td>Returns a complex number from magnitude A, phase angle B (in radians).
       Equivalent to <code>real(A)*(cos(real(B))+1i*sin(real(B)))</code>.</td>
-</tr><tr>
-  <td><code>pow(A,B)</code></td>
-  <td>Exponentiation (A raised to the power B).</td>
-</tr><tr>
   <td><code>real(A)</code></td>
   <td>Return the real part of complex number A. Equivalent to <code>abs(A)*cos(arg(A))</code>.</td>
 </tr><tr>
@@ -1122,6 +1182,37 @@ See also some animated GIF made with MathMod on <a href="https://www.reddit.com/
 }
 </pre>
 <a href="images/Examples/Pariso_02.png">See attached image</a>
+
+<a name="Arena_02"></a>
+<li><pre>
+{
+    "Iso3D": {
+        "Description": ["Arena_02 using user defined variables by Abderrahman Taha 27/06/2020"],
+        "Name": ["Arena_02"],
+        "Component": ["Arena"],
+        "Const": ["c=1/10000",
+            "th=6/10",
+            "N=10"],
+        "Vect": ["4"],
+        "Funct": ["Scherk=sinh(x)*sinh(y)-4*sin(z)",
+            "IsoExterior =Scherk(x,sqrt(y*y+z*z)-(16),N*atan2(z,y),t)",
+            "DFx=((IsoExterior(x+c,y,z,t)-IsoExterior(x,y,z,t))/c)",
+            "DFy=((IsoExterior(x,y+c,z,t)-IsoExterior(x,y,z,t))/c)",
+            "DFz=((IsoExterior(x,y,z+c,t)-IsoExterior(x,y,z,t))/c)",
+            "Rapp=(th/sqrt(x*x+y*y+z*z))",
+            "ThickIsoExterior=  psh(0, DFx(x,y,z,t)) * psh(1, DFy(x,y,z,t)) * psh(2, DFz(x,y,z,t)) * (psh(3, Rapp(csd(0) , csd(1) , csd(2),t)))  * (IsoExterior(x-csd(0)*csd(3) ,y-csd(1)*csd(3),z-csd(2)*csd(3),t))*(IsoExterior(x+csd(0)*csd(3) ,y+csd(1)*csd(3),z+csd(2)*csd(3),t))"],
+        "Fxyz": ["if((sqrt(x*x+y*y+z*z) - 27)<0 & abs(x)<(99/10) ,ThickIsoExterior(x,y,z,t), 1)"],
+        "Xmax": ["10"],
+        "Xmin": ["-10"],
+        "Ymax": ["28"],
+        "Ymin": ["-28"],
+        "Zmax": ["28"],
+        "Zmin": ["-28"]
+    }
+}
+</pre>
+<a href="images/Examples/Arena_02.png">See attached image</a>
+
 </ol>
 
 References:
