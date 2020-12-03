@@ -80,6 +80,12 @@
  </ol>
 </ul>
 
+<h2>FAQ</h2>
+<ul>
+<li><a href="#Doc">MathMod documentation ?</a>
+<li><a href="#Compile">How to compile MathMod ?</a>
+</ul>
+
 <a name="About"></a>
 <h2>About MathMod</h2>
 <ol>
@@ -591,35 +597,43 @@ Used in the "Chained_Sinusoid" script. </td>
 </tr>
 
 <tr>
+ <td><code>i , j</code></td>
+ <td>To use inside the texture defition for paramatric surfaces: Return the current i and j indexes.
+</tr>
+
+<tr>
+ <td><code>max_i , max_j</code></td>
+ <td>To use inside the texture defition for paramatric surfaces: Return the grid values. Example:
+ <pre>
+ "Grid": ["150","200"] --> In this case: max_i=150 and max_j=200
+ </pre>
+</tr>
+
+<tr>
+ <td><code>index</code></td>
+ <td>To use inside the texture defition for paramatric surfaces: Return the current index (ie: index=i*max_j+j)
+</tr>
+
+<tr>
 <td><code>"Vect"</code></td>
 <td>
-(Experimental) Define a set of variables (type double).Example:
-<br><pre>
-"Vect": ["1"],
-"Fxyz": ["Schwarz=if(ThreadId=1, cos(x)+cos(y)+cos(z), -1)"],
-</pre>
+(Experimental) Define a set of variables (type double).
+(<a href="#Arena_02">Script example</a>)
 </td>
 </tr>
 
 <tr>
  <td><code>csd(N)</code></td>
- <td>(Experimental) Return the value of the variable at the index N. Example (<a href="#Arena_02">See full script</a>) :
-<pre>
-"Vect": ["1"],
-"Fxyz": ["Schwarz=if( psh(N,cos(x)+cos(y)+cos(z)), csd(N), 0)"],
-</pre>
+ <td>(Experimental) Return the value of the variable at the index N.
+ (<a href="#Arena_02">Script example</a>)
 </tr>
 
 <tr>
  <td><code>psh(N, val)</code></td>
  <td>(Experimental) Save the value "val" into the variable at index N.
-<pre>
-"Schwarz=if( psh(N, cos(x)+cos(y)+cos(z)) , csd(N), 0)"
-</pre>
-  <a href="#Arena_02">See full script</a>
+  (<a href="#Arena_02">Script example</a>)
 </tr>
 </table>
-
 
 <a name="UserDefinedVariables"></a>
 <h2>User Defined Variables </h2>
@@ -627,29 +641,21 @@ Used in the "Chained_Sinusoid" script. </td>
 <tr>
 <td><code>"Vect"</code></td>
 <td>
-(Experimental) Define a set of variables (type double).Example:
-<br><pre>
-"Vect": ["1"],
-"Fxyz": ["Schwarz=if(ThreadId=1, cos(x)+cos(y)+cos(z), -1)"],
-</pre>
+(Experimental) Define a set of variables (type double).
+(<a href="#Arena_02">Script example</a>)
 </td>
 </tr>
 
 <tr>
  <td><code>csd(N)</code></td>
- <td>(Experimental) Return the value of the variable at the index N. Example (<a href="#Arena_02">See full script</a>) :
-<pre>
-"Vect": ["1"],
-"Fxyz": ["Schwarz=if( psh(N,cos(x)+cos(y)+cos(z)), csd(N), 0)"],
-</pre>
+ <td>(Experimental) Return the value of the variable at the index N.
+ (<a href="#Arena_02">Script example</a>)
 </tr>
 
 <tr>
  <td><code>psh(N, val)</code></td>
- <td>(Experimental) Save the value of val to the variable at index N. Example (<a href="#Arena_02">See full script</a>) :
-<pre>
-"Schwarz=if( psh(N, cos(x)+cos(y)+cos(z)) , csd(N), 0)"
-</pre>
+ <td>(Experimental) Save the value "val" into the variable at index N.
+ (<a href="#Arena_02">Script example</a>)
 </tr>
 </table>
 
