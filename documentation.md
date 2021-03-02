@@ -120,30 +120,30 @@ Free Software Foundation, Inc.,
 <a name="Download"></a>
 <li>
 <h3>Download</h3>
-<b>Current MathMod version is 10.0</b><br>
+<b>Current MathMod version is 11.0</b><br>
 Primary download sites on SourceForge and GitHub:<br>
 <ol>
  <li><a href=https://github.com/parisolab/mathmod/releases>GitHub</a></li>
  <li><a href=https://sourceforge.net/projects/mathmod/>SourceForge</a></li>
 </ol>
-Video to show <a href="https://youtu.be/u1ZfI4DRQnc">MathMod-10.0 ability to animate a combination of parametric and iso surfaces</a>
+Video to show <a href="https://youtu.be/u1ZfI4DRQnc">MathMod ability to animate a combination of parametric and iso surfaces</a>
 </li>
 <a name="Release"></a>
 <li>
 <h3>Release Notes</h3>
-<i><b>MathMod Version 10.0 Release Notes</b></i>
+<i><b>MathMod Version 11.0 Release Notes</b></i>
 This release contains :
 <ol>
-  <li>Bug-fixes, new integrated scripts and major changes to MathMod's core program and internal functionalities.</li>
- <li>Support for mathematical objects made up of parametric and implicit surfaces.</li>
- <li>More efficient use of the system resources (memory & cpu).</li>
- <li>Added 10 new scripts: "NKlein_wire_02", "Triaxial weave", "Icosahedral_crystal", "CSG", "Moebius_Strip", "Wonder_Tree", "Happy_New_Year", "Trefoil_knot", "patriceJ",  "Clebsch_01".</li>
- <li>Added documentation (version 1.0)</li>
- <li>For a complete list of changes made during the course of development, please visit: <a href="https://github.com/parisolab/mathmod/milestone/1">https://github.com/parisolab/mathmod/milestone/1</a></li>
-</ol>
-Release Notes date: 02-March-2019
+  <li>Complete rewrite of MathMod's viewer to make it OpenGl ES compatible: MathMod can now run on mobile systems and platforms with limited resources!
+ See MathMod running on a <a href="https://www.facebook.com/parisolab/posts/3634364993347597">Raspberry Pi4 with RaspberryPi-OS(32 Bit)</a>
 </li>
-
+  <li> </li>
+  <li> </li>
+  <li>Bug-fixes, code optimization and documentation update.</li>
+  <li>For a complete list of changes made during the course of development, please visit: <a href="https://github.com/parisolab/mathmod/milestone/3">MathMod-11.0</a></li>
+</ol>
+Release Notes date:
+</li>
 <a name="Assistance"></a>
 <li>
 <h2>Seeking-assistance</h2>
@@ -556,24 +556,6 @@ Function use in "fhelix" and "Tori of helices" scripts
 </td>
  </tr>
 
-
- <tr>
-  <td><code>cmpId</code></td>
-  <td>Return the compound ID. Available only inside the "Texture" object. Example:
-<pre>"Texture": {
-        "Colors": [
-            "R=if(cmpId = (130), (6/10), (7/10))",
-            "G=if((cmpId = 130), (1/10), (5/10))",
-            "B=if((cmpId = 130), (3/10), (0))",
-            "T=if((cmpId = 130), (7/10), (1))"
-        ],
-        "Name": "Gold",
-        "Noise": ""
-    }</pre>
-Used in the "BlackHole" script.
-</td>
- </tr>
-
  <tr>
   <td><code>CmpId(0)</code></td>
   <td>Return the compound ID. Available only inside the "Funct" objects array. Example:
@@ -584,56 +566,129 @@ Used in the "BlackHole" script.
             "Yz=k0*sin(u)",
             ...
           ]
- </pre>
-Used in the "Chained_Sinusoid" script. </td>
+ </pre>Used in the "Chained_Sinusoid" script. </td>
  </tr>
+
+</table>
+
+<a name="InternalFParameters"></a>
+<h2>Internal parameters</h2>
+<ul>
+
+<li>
+<h3>Isosurfaces</h3>
+<p><table border=2>
 
 <tr>
  <td><code>ThreadId</code></td>
  <td>Return the Thread ID. Example: To draw the isosurface portion calculated by the thread number 1
-<pre>
-"Fxyz": [" if(ThreadId=1, cos(x) + cos(y) + cos(z), 0)"],
-</pre>
+<pre>"Fxyz": [" if(ThreadId=1, cos(x) + cos(y) + cos(z), 0)"]</pre></td>
 </tr>
 
 <tr>
- <td><code>i , j</code></td>
- <td>To use inside the texture defition for paramatric surfaces: Return the current i and j indexes.
+ <td><code>max_ijk</code></td>
+ <td>Refers to the Grid maximum value. Example:
+ <pre>"Grid": ["150"] --> max_ijk=150</pre></td>
 </tr>
 
+<tr>
+ <td><code>i_indx,j_indx,k_indx</code></td>
+ <td>The index of the current voxel being evaluated</td>
+</tr>
+</table>
+
+
+<li>
+<h3>Isosurfaces textures</h3>
+<p><table border=2>
+
+<tr>
+ <td><code>indx</code></td>
+ <td>Return the current vertex index.</td>
+</tr>
+
+<tr>
+ <td><code>max_ijk</code></td>
+ <td>Refers to the Grid maximum value. Example:
+ <pre>
+ "Grid": ["150"] --> max_ijk=150
+ </pre>
+ </td>
+</tr>
+
+<tr>
+ <td><code>x_sup,y_sup,z_sup,x_inf,y_inf,z_inf</code></td>
+ <td> The isosurface definition domaine limits.
+ <pre>
+ "Xmin": ["10"] , "Xmax": ["pi"] --> x_inf=0 and x_sup=pi
+ </pre>
+ </td>
+</tr>
+
+<tr>
+ <td><code>x_step,y_step,z_step</code></td>
+ <td>
+ <pre>
+ x_step=(x_sup-x_inf)/max_ijk
+ </pre>
+ </td>
+</tr>
+
+<tr>
+ <td><code>cmpId</code></td>
+ <td>The compound ID.
+</td>
+</tr>
+
+</table>
+
+<li>
+<h3>Parametric surfaces</h3>
+<p><table border=2>
+
+<tr>
+ <td><code>ThreadId</code></td>
+ <td>Return the Thread ID </td>
+</tr>
+
+</table>
+
+<li>
+<h3>Parametric textures</h3>
+<p><table border=2>
+<tr>
+ <td><code>i_indx , j_indx</code></td>
+ <td>Return the current i and j indexes.
+</tr>
 <tr>
  <td><code>max_i , max_j</code></td>
- <td>To use inside the texture defition for paramatric surfaces: Return the grid values. Example:
+ <td>Return the grid values. Example:
  <pre>
  "Grid": ["150","200"] --> In this case: max_i=150 and max_j=200
  </pre>
 </tr>
-
 <tr>
- <td><code>index</code></td>
- <td>To use inside the texture defition for paramatric surfaces: Return the current index (ie: index=i*max_j+j)
+ <td><code>indx</code></td>
+ <td>Return the current index (ie: indx=i*max_j+j)
 </tr>
-
 <tr>
-<td><code>"Vect"</code></td>
-<td>
-(Experimental) Define a set of variables (type double).
-(<a href="#Arena_02">Script example</a>)
+ <td><code>cmpId</code></td>
+ <td>Return the compound ID. Available only inside the "Texture" object. Example:
+<pre>"Texture": {
+       "Colors": [
+           "R=if(cmpId = (130), (6/10), (7/10))",
+           "G=if((cmpId = 130), (1/10), (5/10))",
+           "B=if((cmpId = 130), (3/10), (0))",
+           "T=if((cmpId = 130), (7/10), (1))"
+       ],
+       "Name": "Gold",
+       "Noise": ""
+   }</pre>
+Used in the "BlackHole" script.
 </td>
 </tr>
-
-<tr>
- <td><code>csd(N)</code></td>
- <td>(Experimental) Return the value of the variable at the index N.
- (<a href="#Arena_02">Script example</a>)
-</tr>
-
-<tr>
- <td><code>psh(N, val)</code></td>
- <td>(Experimental) Save the value "val" into the variable at index N.
-  (<a href="#Arena_02">Script example</a>)
-</tr>
 </table>
+</ul>
 
 <a name="UserDefinedVariables"></a>
 <h2>User Defined Variables </h2>
@@ -667,7 +722,7 @@ C/C++ languages.
 Arithmetic float expressions can be created from float literals, variables
 or functions using the following operators in this order of precedence:
 
-<p>List of mathematic operators
+<p>List of mathematic operators:
 
 <p><table border=2>
  <tr>
