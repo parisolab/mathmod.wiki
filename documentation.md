@@ -11,6 +11,7 @@
  <li><a href="#Copyright">Copyright</a>
  <li><a href="#Download">Download</a>
  <li><a href="#Compile">Compile MathMod from source</a>
+ <li><a href="#Run">Run MathMod packages</a>
  <li><a href="#Docum">Documentation</a>
  <li><a href="#Release">Release Notes</a>
  <li><a href="#Assistance">Seeking-assistance</a>
@@ -22,6 +23,8 @@
  <li><a href="#Parametric_surface">Parametric surface</a>
  <li><a href="#Implicit_function">Implicit function</a>
  <li><a href="#Implicit_surface">Implicit surface</a>
+ <li><a href="#Complex_function">Functions of a Complex Variable</a>
+ <li><a href="#Complex_visualization">Visualizing Functions of a Complex Variable</a>
  </ol>
  <li><a href="#Procedural_texture">Procedural texture</a>
  <ol>
@@ -97,7 +100,7 @@ Moreover, it allows to export it's mathematical models to OBJ format and generat
 <a name="Copyright"></a>
 <li><h3>Copyright</h3>
 
-<pre>Copyright (C) 2020 by Abderrahman Taha
+<pre>Copyright (C) 2021 by Abderrahman Taha
 
 This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -117,7 +120,7 @@ Free Software Foundation, Inc.,
 <a name="Download"></a>
 <li>
 <h3>Download</h3>
-<b>Current MathMod version is 11.0</b><br>
+<b>Current MathMod version is 12.0</b><br>
 Primary download sites on SourceForge and GitHub:<br>
 <ol>
  <li><a href=https://github.com/parisolab/mathmod/releases>GitHub</a></li>
@@ -133,30 +136,71 @@ Video to show <a href="https://youtu.be/u1ZfI4DRQnc">MathMod ability to animate 
 <ol>
  <li>Download <a href=https://download.qt.io/official_releases/qt/>Qt</a></li>
  <li>Download <a href=https://github.com/parisolab/mathmod/releases>MathMod's source code</a></li>
- <li> In a command line window, execute: "qmake; make"  OR use the qt-creator IDE to compile MathMod project</li>
+ <li> In a command line window, execute: "qmake; make"  OR use the qt-creator IDE to compile MathMod.pro project</li>
+ <li> Troubleshooting:<br>
+      1) First thing to try to solve a compilation issue is to open "drawingoptions.ui" with your current qt-creator and save it again.<br>
+      This simple procedure will generate an UI file that is compatible with your installed QT version.<br>
+</li>
 </ol>
 </li>
 
+<a name="Run"></a>
+<li>
+<h3>Run MathMod packages</h3>
+<ol>
+ <li><b>Linux:</b><br>
+ In a command line terminal:<br>
+ 1) cd mathmod-xx.x-Linu64-static<br>
+ 2) ./RunMathMod.sh &<br>
+ or<br>
+ 2) sh RunMathMod.sh &<br>
+ If step (2) didn't work, try :<br>
+ 1) sudo ./RunMathMod.sh<br>
+ 2) chmod +x RunMathMod.sh<br>
+ 3) ./RunMathMod.sh<br>
+</li>
+ <li><b>RaspberryPiOS (32):</b><br>
+ 1) Download and unzip mathmod-xx.x-RaspberrypiOS32.zip<br>
+ 2) Install qt: sudo apt-get install -y qt5-default<br>
+ 3) cd mathmod-xx.x-RaspberrypiOS32<br>
+ 4) ./mathmod<br>
+ See how <a href="https://youtu.be/72q15_UuAG8">MathMod-11.0 performs on a RaspberryPi4 with RaspberryPiOS(32)</a><br>
+ </li>
+</ol>
+</li>
+
+<a name="Docum"></a>
+<li>
+<h3>Documentation</h3>
+The documentation's lacation path is set from MathMod's configuration file mathmodconfig.js from either:<br>
+1) "ReleaseInfos"-->"DocPartialPath": In this case, the documentation's location path will be the sum of MathMod's exec file location "+" "DocPartialPath"<br>
+2) "ReleaseInfos"-->"DocAbsolutePath" : It will be used by default if it's not null<br>
+</li>
 
 <a name="Release"></a>
 <li>
 <h3>Release Notes</h3>
-<i><b>MathMod Version 11.0 Release Notes</b></i>
-This release contains :
-<ol>
-  <li>Complete rewrite of MathMod's viewer in order to make it OpenGl ES compatible: MathMod can now run (or easily adaptable to run) on mobile systems and platforms with limited resources!
- See MathMod running on a <a href="https://www.facebook.com/parisolab/posts/3634364993347597">Raspberry Pi4 with RaspberryPi-OS(32 Bit)</a>
-</li>
-  <li>Added: possibility to hide a specific component, two new scripts ("Groupings of Knots" , "Knotted Möbius strips") </li>
-  <li>Bug-fixes, code optimization and documentation update.</li>
-  <li>For a complete list of changes made during the course of development, please visit: <a href="https://github.com/parisolab/mathmod/milestone/3">MathMod-11.0</a></li>
+<i><b>MathMod Version 12.0 Release Notes</b>
+</i>
+ <ol>
+<li> MathMod support for Android and IOS platforms (MathMod on Google's PlayStore and Apple's AppStore)
+<li> GUI improvement to support small screen formats:</li>
+   <ol>
+   <li> Merged MathMod's two main windows into one</li>
+   <li> Added touch gestures support</li>
+   <li> Multi cores calculations optimization for embedded systems</li>
+   </ol>
+<li> Mandelbrot and Julia fractal functions support</li>
+<li> New scripts: "Noids", "k_Noids", "Riemann_Minimal_Surface", "MandelBulb", "MandelTemple", "JuliaFractal", "MandelbrotTorus", "MandelbrotIsoSpheres", "MandelbrotSphere", "Mandelbrot", "Spherical_Harmonics"</li>
+<li> Bug-fixes, code optimization and documentation update.</li>
+<li> For a complete list of changes made during the course of development, please visit: <a href="https://github.com/parisolab/mathmod/milestone/5">MathMod-12.0</a></li>
 </ol>
-Release Notes date: 07/03/2021
+
+Release Notes date: 26/09/2024
 </li>
 <a name="Assistance"></a>
 <li>
 <h3>Seeking-assistance</h3>
-
 <p align="center"><span style=" font-size:12pt;">Author: Abderrahman Taha (</span><a href="taha_ab@yahoo.fr"><span style=" font-size:12pt; text-decoration: underline; color:#60999e;">taha_ab@yahoo.fr</span></a><span style=" font-size:12pt;">)</span></p>
 <p align="center"><span style=" font-size:12pt;">GitHub: </span><a href="https://github.com/parisolab/mathmod"><span style=" text-decoration: underline; color:#0000ff;">https://github.com/parisolab/mathmod</span></a></p>
 <p align="center"><span style=" font-size:10pt;">Home:</span><a href="https://sourceforge.net/projects/mathmod"><span style=" text-decoration: underline; color:#0000ff;">https://sourceforge.net/projects/mathmod</span></a></p>
@@ -208,13 +252,52 @@ A parametric surface is the image of an open subset of the Euclidean plane (typi
 In mathematics, an implicit equation is a relation of the form R ( x 1 , … , x n ) = 0 , where R is a function of several variables (often a polynomial).<br>
 For example, the implicit equation of the unit circle is x 2 + y 2 − 1 = 0 .
 </li>
+
 <a name="Implicit_surface"></a>
 <li><h3> Implicit surface</h3>
 An implicit surface in a Euclidean space (or, more generally, in an affine space) of dimension 3 is the set of the common zeros of a differentiable function of three variables<br>
 
 <code>f ( x , y , z ) = 0 </code>
 </li>
+
+<a name="Complex_function"></a>
+<li><h3> Functions of a Complex Variable</h3>
+In mathematics, a complex number is a number that can be expressed in the form a + bi,
+where a and b are real numbers, and i is a symbol called the imaginary unit,
+and satisfying the equation i^2 = −1.<br>
+A complex function F = U+iV of a complex variable z=u+iv is introduced as a
+complex-valued function of two real variables, u and v : F(z) = F(u+iv) = U(u, v) +iV(u, v).<br>
+Hence, to specify a complex function it is enough to specify two real functions: U(u, v) and V(u, v).<br>
+<code>To give a simple example of this, consider f(z) = z^2 ==>
+f(u+iv) = u^2 - v^2 +i2*u*v</code>
+</li>
+
+<a name="Complex_visualization"></a>
+<li><h3> Visualizing Functions of a Complex Variable</h3>
+A function of a complex variable, w = f(z), can be thought in terms of its real components:
+ f(u+iv) = U(u,v) + iV(u,v).<br>
+MathMod supported ways to visualize the set of points (u, v, U, V) satisfying this equation:
+<ul>
+        <li>Explicitly dropping one of the coordinates allows us to render a 3D surface.
+        We can also encode the remaining coordinate by coloring the surface(not yet supported)<br>
+        <a href="#Complex3D_01">Script sample</a>
+                <ul>
+                        <li>(u, v, U) can be seen by graphing Re(f(u+iv))</li>
+                        <li>(u, v, V) can be seen by graphing Im(f(u+iv))</li>
+                        <li>(u, U, V) can be seen by graphing the real part of the inverse of f.</li>
+                        <li>(v, U, V) can be seen by graphing the imaginary part of the inverse of f.</li>
+                        <li>We can also graph the magnitude or phase of f(u+iv).</li>
+                </ul>
+                </li>
+        <li>The points (u, v, U, V) represent a surface in four dimensions.<br>
+        This surface can be drawn using perspective projection in much the same way 3D surfaces are rendered on screen.<br>
+        <a href="#Complex4D_Saddle">Script sample</a>
+        </li>
+</ul>
+
+</li>
 </ol>
+
 <a name="Procedural_texture"></a>
 <h2> Procedural texture</h2>
 <ol>
@@ -246,12 +329,14 @@ JSON objects are written in key/value pairs. Keys must be strings, and values mu
 <a name="Supported_objects"></a>
 <li>
 <h3>Supported mathematical objects:</h3>
-There are four major type of mathematical objects supported by MathMod:<br>
+There are six major type of mathematical objects supported by MathMod:<br>
 
 1.  <b>"Iso3D"</b>   : Isosurfaces<br>
 2.  <b>"Param3D"</b>  : 3D parametric surfaces<br>
-3.  <b>"Param4D"</b>   : 4D parametric surfaces<br>
-4.  <b>"ParIso"</b>    : Isosurfaces + 3D parametric surfaces ("Iso3D" + "Param3D")<br>
+3.  <b>"Param3D_C"</b>  : 3D complex surfaces<br>
+4.  <b>"Param4D"</b>   : 4D parametric surfaces<br>
+5.  <b>"Param4D_C"</b>   : 4D complex surfaces<br>
+6.  <b>"ParIso"</b>    : Isosurfaces + 3D parametric surfaces ("Iso3D" + "Param3D")<br>
 </li>
 <a name="Mandatory_Keys"></a>
 <li>
@@ -283,7 +368,7 @@ Mandatory Keys For <b>"Iso3D"</b>:
 </tr>
 </table>
 
-Mandatory Keys For <b>"Param3D"</b> and <b>"Param4D"</b>:
+Mandatory Keys For <b>"Param3D"</b>, <b>"Param3D_C"</b>, <b>"Param4D"</b> and <b>"Param4D_C"</b>:
 <p><table border=2>
 <tr>
 <td><code>"Fx","Fy","Fz"</code></td>
@@ -381,7 +466,11 @@ You can give it another name (ie: "Infos" , ...) or delete it from the script (r
 <ol>
 <a name="Texture"></a>
 <li>
-<b>"Texture"</b>: The texture generating function is evaluated over R^3 at each visible surface point of the model.Example:<br>
+<b>"Texture"</b>: The texture generating function is evaluated over R^3 at each visible surface point of the model.<br>
+MathMod support the RGB color model and it's alternative representation HSV (also known as HSB) .<br>
+Accepted parameters for the texture of parametric surfaces : "x,y,z,u,v,i_indx,j_indx,indx,max_i,max_j,cmpId,t,Z"<br>
+Accepted parameters for the texture of implicit surfaces : "x,y,z,t,cmpId,indx,x_step,y_step,z_step,max_ijk,x_sup,y_sup,z_sup,x_inf,y_inf,z_inf"<br>
+Script sample:<br>
 <pre>"Texture": {
    "Name": "Lines",
    "Noise": "NoiseW(x,y,z,(1),(2),(0))",
@@ -434,17 +523,12 @@ Each of the various pattern types available is in fact a mathematical function t
  <li><a href="#Pariso_02">Pariso_02</a></li>
 </ol>
 </li>
-
 </ol>
 </li>
-
 
 <a name="InternalFunctions"></a>
 <li>
 <h3>Internal functions </h3>
-
-
-
 
 <p><table border=2>
  <tr>
@@ -494,18 +578,15 @@ Each of the various pattern types available is in fact a mathematical function t
 </td>
  </tr>
 
-
  <tr>
   <td><code>fmesh</code></td>
   <td>
-
-<p>
+  <p>
   <code>f_mesh1(x,y,z, P0, P1, P2, P3, P4)</code> The overall thickness of the threads is controlled by the
  isosurface threshold, not by a parameter. If you render a mesh1 with zero threshold, the threads have zero thickness
  and are therefore invisible. Parameters P2 and P4 control the shape of the thread relative to this threshold
  parameter.
 <ul>
-
  <li>
    <code>P0</code> : Distance between neighboring threads in the x direction
  <li>
@@ -523,11 +604,9 @@ Each of the various pattern types available is in fact a mathematical function t
   <tr>
    <td><code>fhelix1</code></td>
    <td>
-
 <p>
   <code>f_helix1(x,y,z, P0, P1, P2, P3, P4, P5, P6)</code>
 <ul>
-
  <li>
    <code>P0</code> : Number of helixes - e.g. 2 for a double helix
  <li>
@@ -546,7 +625,6 @@ Each of the various pattern types available is in fact a mathematical function t
 Function use in "fhelix" and "Tori of helices" scripts
    </td>
   </tr>
-
   <tr>
    <td><code>fhelix2</code></td>
    <td>
@@ -568,10 +646,8 @@ Function use in "fhelix" and "Tori of helices" scripts
  <li>
    <code>P6</code> : Cross section rotation angle (degrees)
 </ul>
-
 </td>
  </tr>
-
  <tr>
   <td><code>CmpId(0)</code></td>
   <td>Return the compound ID. Available only inside the "Funct" objects array. Example:
@@ -585,36 +661,48 @@ Function use in "fhelix" and "Tori of helices" scripts
  </pre>Used in the "Chained_Sinusoid" script. </td>
  </tr>
 
-</table>
+<tr>
+ <td><code>JuliaFractal</code></td>
+ <td>Return the JuliaFractal value. Example:
+<pre>
+"Fx": ["u"],
+"Fy": ["v"],
+"Fz": ["JuliaFractal(u,v,Realc,Imagc,Iter)/8000"]
+</pre>See "JuliaFractal" script </td>
+</tr>
 
+<tr>
+ <td><code>MandelFractal</code></td>
+ <td>Return the JuliaFractal value. Example:
+<pre>
+"Fxyz": ["-((x^2+y^2-(MandelFractal(-z,sqrt(x*x+y*y), Iter)/Iter)^2))"],
+</pre>See "MandelTemple" script </td>
+</tr>
+
+
+</table>
 <a name="InternalFParameters"></a>
 <li>
 <h3>Internal parameters</h3>
 <ul>
-
 <li>
 <h3>Isosurfaces</h3>
 <p><table border=2>
-
 <tr>
  <td><code>ThreadId</code></td>
  <td>Return the Thread ID. Example: To draw the isosurface portion calculated by the thread number 1
 <pre>"Fxyz": [" if(ThreadId=1, cos(x) + cos(y) + cos(z), 0)"]</pre></td>
 </tr>
-
 <tr>
  <td><code>max_ijk</code></td>
  <td>Refers to the Grid maximum value. Example:
  <pre>"Grid": ["150"] --> max_ijk=150</pre></td>
 </tr>
-
 <tr>
  <td><code>i_indx,j_indx,k_indx</code></td>
  <td>The index of the current voxel being evaluated</td>
 </tr>
 </table>
-
-
 <li>
 <h3>Isosurfaces textures</h3>
 <p><table border=2>
@@ -952,11 +1040,8 @@ or functions using the following operators in this order of precedence:
 
 </li>
 </ol>
-
-
 <a name="Configuration"></a>
 <h2>Configuration file</h2>
-
 <p>"mathmodconfig.js" file is the main source for MathMod's parameters settings.<br>
 MathMod uses an integrated configuration file but it can generate a copy for you when needed. Here is how:
 <ol>
@@ -995,7 +1080,7 @@ MathMod uses an integrated configuration file but it can generate a copy for you
         "GL_SPECULAR": [50, 50, 50, 100],
         "GL_SHININESS": 110
     }</code></td>
-  <td>OpenGL setting for MathMod's 3D viewer window. OpenGL settings can also be modified from the GUI (see attached <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/opengl.png">image</a>)</td>
+  <td>OpenGL setting for MathMod's 3D viewer window. OpenGL settings can also be modified from the GUI (see attached <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/Specular.png">image</a>)</td>
  </tr>
  <tr>
   <td><code>"ThreadsConfig": {
@@ -1004,7 +1089,7 @@ MathMod uses an integrated configuration file but it can generate a copy for you
         "MinThreadsNumber": 1,
         "MaxThreadsNumber": 64
     }</code></td>
-  <td><a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/threads.png">image</a></td>
+  <td><a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/Threads.png">image</a></td>
  </tr>
  <tr>
   <td><code>"WindowPosition": {
@@ -1132,13 +1217,18 @@ See also some animated GIF made with MathMod on <a href="https://www.reddit.com/
   </li>
   <a name="ViewControls"></a>
   <li><h3>The "View Controls" page</h3>
-  <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/ViewControls/ViewControls.png">View Controls page</a>
+  <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/ViewControls/viewcontrols_cnd.png">CND page</a>
+  <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/ViewControls/viewcontrols_rotation.png">Rotation page</a>
+  <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/ViewControls/viewcontrols_timestep.png">Time Step page</a>
+  <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/ViewControls/viewcontrols_exportscal.png">Export Scal page</a>
   </li>
   <a name="Appearance"></a>
   <li><h3>The "Appearance" page</h3>
   <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/colors.png">Colors page</a><br>
-  <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/opengl.png">OpenGL page</a><br>
-  <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/textures.png">Texture page</a><br>
+  <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/texture.png">Texture page</a><br>
+  <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/specular.png">Specular page</a><br>
+  <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/ambient.png">Ambient page</a><br>
+  <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/diffuse.png">Diffuse page</a><br>
   <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Appearance/threads.png">Threads page</a><br>
   </li>
   <a name="Sliders"></a>
@@ -1167,8 +1257,7 @@ See also some animated GIF made with MathMod on <a href="https://www.reddit.com/
     }
 }
 </pre>
-<a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/examples/Models_Intersection.png">See attached image</a>
-
+<a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Examples/Models_Intersection.png">See attached image</a>
 
 <a name="CellNoiseSchwarz"></a>
 <li><pre>
@@ -1238,6 +1327,50 @@ See also some animated GIF made with MathMod on <a href="https://www.reddit.com/
 }
 </pre>
 <a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Examples/The_Dome_v1.png">See attached image</a>
+
+<a name="Complex3D_01"></a>
+<li><pre>
+{
+    "Param3D_C": {
+        "Description": ["Complex3D_01 by Abderrahman Taha 28/04/2021"],
+        "Description": ["Complex function: f(z)=2*z^2+ 2*z +2"],
+        "Name": ["Complex3D_01"],
+        "Component": ["complex"],
+        "Fx": ["u"],
+        "Fy": ["v"],
+        "Fz": ["abs(2*z*z+2*z+2)/3"],
+        "Umax": ["1"],
+        "Umin": ["-2"],
+        "Vmax": ["2"],
+        "Vmin": ["-2"]
+    }
+}
+</pre>
+<a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Examples/Complex3D_01.png">See attached image</a>
+
+
+<a name="Complex4D_Saddle"></a>
+<li><pre>
+{
+    "Param4D_C": {
+        "Description": ["Complex_Saddle by Abderrahman Taha 28/04/2021"],
+        "Component": ["Saddle"],
+        "Name": ["Complex4D_Saddle"],
+        "Fx": ["u"],
+        "Fy": ["v"],
+        "Fz": ["real(z*z)/2"],
+        "Fw": ["imag(z*z)/2"],
+        "Umax": ["2"],
+        "Umin": ["-2"],
+        "Vmax": ["2"],
+        "Vmin": ["-2"]
+    }
+}
+</pre>
+<a href="https://github.com/parisolab/mathmod/blob/master/documentation/images/Examples/Complex4D_Saddle.png">See attached image</a>
+
+
+
 
 <a name="Pariso_02"></a>
 <li><pre>
