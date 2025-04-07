@@ -188,7 +188,7 @@ The documentation's lacation path is set from MathMod's configuration file mathm
 <li> For a complete list of changes made during the course of development, please visit: <a href="https://github.com/users/parisolab/projects/2">MathMod-12.1</a></li>
 </ol>
 
-Release Notes date: 26/09/2024
+Release Notes date: 10/04/2025
 </li>
 <a name="Assistance"></a>
 <li>
