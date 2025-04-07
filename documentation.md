@@ -100,7 +100,7 @@ Moreover, it allows to export it's mathematical models to OBJ format and generat
 <a name="Copyright"></a>
 <li><h3>Copyright</h3>
 
-<pre>Copyright (C) 2021 by Abderrahman Taha
+<pre>Copyright (C) 2025 by Abderrahman Taha
 
 This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -120,7 +120,7 @@ Free Software Foundation, Inc.,
 <a name="Download"></a>
 <li>
 <h3>Download</h3>
-<b>Current MathMod version is 12.0</b><br>
+<b>Current MathMod version is 12.1</b><br>
 Primary download sites on SourceForge and GitHub:<br>
 <ol>
  <li><a href=https://github.com/parisolab/mathmod/releases>GitHub</a></li>
@@ -180,20 +180,12 @@ The documentation's lacation path is set from MathMod's configuration file mathm
 <a name="Release"></a>
 <li>
 <h3>Release Notes</h3>
-<i><b>MathMod Version 12.0 Release Notes</b>
+<i><b>MathMod Version 12.1 Release Notes</b>
 </i>
  <ol>
-<li> MathMod support for Android and IOS platforms (MathMod on Google's PlayStore and Apple's AppStore)
-<li> GUI improvement to support small screen formats:</li>
-   <ol>
-   <li> Merged MathMod's two main windows into one</li>
-   <li> Added touch gestures support</li>
-   <li> Multi cores calculations optimization for embedded systems</li>
-   </ol>
-<li> Mandelbrot and Julia fractal functions support</li>
-<li> New scripts: "Noids", "k_Noids", "Riemann_Minimal_Surface", "MandelBulb", "MandelTemple", "JuliaFractal", "MandelbrotTorus", "MandelbrotIsoSpheres", "MandelbrotSphere", "Mandelbrot", "Spherical_Harmonics"</li>
+<li> "SeaShells_Mathematical_Modeling" script to model "Lyria","Wentletrap","Conus","Natalina"and "Ammonite" SeaShells.</li>
 <li> Bug-fixes, code optimization and documentation update.</li>
-<li> For a complete list of changes made during the course of development, please visit: <a href="https://github.com/parisolab/mathmod/milestone/5">MathMod-12.0</a></li>
+<li> For a complete list of changes made during the course of development, please visit: <a href="https://github.com/users/parisolab/projects/2">MathMod-12.1</a></li>
 </ol>
 
 Release Notes date: 26/09/2024
