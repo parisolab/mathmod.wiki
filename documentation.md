@@ -100,7 +100,7 @@ Moreover, it allows to export it's mathematical models to OBJ format and generat
 <a name="Copyright"></a>
 <li><h3>Copyright</h3>
 
-<pre>Copyright (C) 2025 by Abderrahman Taha
+<pre>Copyright (C) 2021 by Abderrahman Taha
 
 This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -120,7 +120,7 @@ Free Software Foundation, Inc.,
 <a name="Download"></a>
 <li>
 <h3>Download</h3>
-<b>Current MathMod version is 12.1</b><br>
+<b>Current MathMod version is 13.0</b><br>
 Primary download sites on SourceForge and GitHub:<br>
 <ol>
  <li><a href=https://github.com/parisolab/mathmod/releases>GitHub</a></li>
@@ -128,7 +128,6 @@ Primary download sites on SourceForge and GitHub:<br>
 </ol>
 Video to show <a href="https://youtu.be/u1ZfI4DRQnc">MathMod ability to animate a combination of parametric and iso surfaces</a>
 </li>
-
 
 <a name="Compile"></a>
 <li>
@@ -173,22 +172,22 @@ Video to show <a href="https://youtu.be/u1ZfI4DRQnc">MathMod ability to animate 
 <li>
 <h3>Documentation</h3>
 The documentation's lacation path is set from MathMod's configuration file mathmodconfig.js from either:<br>
-1) "ReleaseInfos"-->"DocPartialPath": In this case, the documentation's location path will be the sum of MathMod's exec file location "+" "DocPartialPath"<br>
-2) "ReleaseInfos"-->"DocAbsolutePath" : It will be used by default if it's not null<br>
+1) "ReleaseInfos"-->"DocPartialPath": In this case, the documentation's location path will be MathMod's exec file location "+" "DocPartialPath"<br>
+2) "ReleaseInfos"-->"DocAbsolutePath" : It will be used by default if it isn't null<br>
 </li>
 
 <a name="Release"></a>
 <li>
 <h3>Release Notes</h3>
-<i><b>MathMod Version 12.1 Release Notes</b>
+<i><b>MathMod Version 13.0 Release Notes</b>
 </i>
  <ol>
-<li> "SeaShells_Mathematical_Modeling" script to model "Lyria","Wentletrap","Conus","Natalina"and "Ammonite" SeaShells.</li>
-<li> Bug-fixes, code optimization and documentation update.</li>
-<li> For a complete list of changes made during the course of development, please visit: <a href="https://github.com/users/parisolab/projects/2">MathMod-12.1</a></li>
+<li> Script generator to add thickness to iso/parametric surfaces </li>
+<li> Undo/Redo commands for navigating through previous scripts</li>
+<li> New scripts, Bug-fixes, code optimization and documentation update</li>
+<li> For a complete list of changes made during the course of development, please visit: <a href="https://github.com/users/parisolab/projects/2">MathMod-13.0</a></li>
 </ol>
-
-Release Notes date: 10/04/2025
+Release Notes date: 29/10/2025
 </li>
 <a name="Assistance"></a>
 <li>
@@ -459,7 +458,7 @@ You can give it another name (ie: "Infos" , ...) or delete it from the script (r
 <a name="Texture"></a>
 <li>
 <b>"Texture"</b>: The texture generating function is evaluated over R^3 at each visible surface point of the model.<br>
-MathMod support the RGB color model and it's alternative representation HSV (also known as HSB).  NB:HSV components are in the range [0…1]<br>
+MathMod support the RGB color model and it's alternative representation HSV (also known as HSB. NB:HSV components are in the range [0…1].<br>
 Accepted parameters for the texture of parametric surfaces : "x,y,z,u,v,i_indx,j_indx,indx,max_i,max_j,cmpId,t,Z"<br>
 Accepted parameters for the texture of implicit surfaces : "x,y,z,t,cmpId,indx,x_step,y_step,z_step,max_ijk,x_sup,y_sup,z_sup,x_inf,y_inf,z_inf"<br>
 Script sample:<br>
